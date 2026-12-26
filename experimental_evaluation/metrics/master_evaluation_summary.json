@@ -1,0 +1,347 @@
+{
+  "generated_at": "2026-12-22T15:14:16Z",
+  "experiments": [
+    {
+      "experiment_name": "CareerBridge RAG Retrieval & Multi-Student Isolation Evaluation",
+      "model_name": "Xenova/all-MiniLM-L6-v2 (384-d cosine pgvector)",
+      "model_version": "@xenova/transformers ^2.17.2 (pretrained, un-finetuned)",
+      "model_origin": "Pretrained & Integrated",
+      "dataset_name": "CareerBridge_RAG_Retrieval_Benchmark_v1",
+      "dataset_source": "Manually authored & verified against database/seeds/seed_rag_knowledge.js",
+      "number_of_evaluated_samples": 28,
+      "evaluation_date": "2026-12-22T15:10:44Z",
+      "status": "EVALUATED",
+      "metrics": {
+        "in_domain_queries": 21,
+        "out_of_domain_queries": 7,
+        "deployed_retrieval": {
+          "per_k": {
+            "K=1": {
+              "hit_rate_at_k": 0.9524,
+              "recall_at_k": 0.9524,
+              "hits": 20,
+              "total": 21
+            },
+            "K=2": {
+              "hit_rate_at_k": 1.0,
+              "recall_at_k": 1.0,
+              "hits": 21,
+              "total": 21
+            },
+            "K=3": {
+              "hit_rate_at_k": 1.0,
+              "recall_at_k": 1.0,
+              "hits": 21,
+              "total": 21
+            },
+            "K=4": {
+              "hit_rate_at_k": 1.0,
+              "recall_at_k": 1.0,
+              "hits": 21,
+              "total": 21
+            },
+            "K=5": {
+              "hit_rate_at_k": 1.0,
+              "recall_at_k": 1.0,
+              "hits": 21,
+              "total": 21
+            }
+          },
+          "mrr": 0.9762
+        },
+        "unfiltered_retrieval": {
+          "per_k": {
+            "K=1": {
+              "hit_rate_at_k": 0.9524,
+              "recall_at_k": 0.9524,
+              "hits": 20,
+              "total": 21
+            },
+            "K=2": {
+              "hit_rate_at_k": 1.0,
+              "recall_at_k": 1.0,
+              "hits": 21,
+              "total": 21
+            },
+            "K=3": {
+              "hit_rate_at_k": 1.0,
+              "recall_at_k": 1.0,
+              "hits": 21,
+              "total": 21
+            },
+            "K=4": {
+              "hit_rate_at_k": 1.0,
+              "recall_at_k": 1.0,
+              "hits": 21,
+              "total": 21
+            },
+            "K=5": {
+              "hit_rate_at_k": 1.0,
+              "recall_at_k": 1.0,
+              "hits": 21,
+              "total": 21
+            }
+          },
+          "mrr": 0.9762
+        },
+        "mean_in_domain_top1_cosine_similarity": 0.6327,
+        "mean_ood_raw_top1_cosine_similarity": 0.2157,
+        "out_of_domain_false_retrieval_rate_unfiltered": 1.0,
+        "out_of_domain_false_retrieval_rate_deployed": 0.0,
+        "rbac_and_quarantine_forbidden_leaks": 0,
+        "multi_student_isolation": {
+          "concurrent_snapshots_verified": 3,
+          "student_distinct_profiles": [
+            {
+              "student": "Student_A",
+              "completed_exams_count": 2,
+              "latest_percentage": 0,
+              "target_role": "Software Engineer"
+            },
+            {
+              "student": "Student_B",
+              "completed_exams_count": 3,
+              "latest_percentage": 70,
+              "target_role": "Software Engineer"
+            },
+            {
+              "student": "Student_C",
+              "completed_exams_count": 9,
+              "latest_percentage": 20,
+              "target_role": "Software Engineer"
+            }
+          ],
+          "rls_checks": [
+            {
+              "student": "Student_A",
+              "foreign_exam_rows_visible": 0,
+              "foreign_plan_rows_visible": 0,
+              "strictly_isolated": true
+            },
+            {
+              "student": "Student_B",
+              "foreign_exam_rows_visible": 0,
+              "foreign_plan_rows_visible": 0,
+              "strictly_isolated": true
+            },
+            {
+              "student": "Student_C",
+              "foreign_exam_rows_visible": 0,
+              "foreign_plan_rows_visible": 0,
+              "strictly_isolated": true
+            }
+          ],
+          "all_rls_strictly_isolated": true,
+          "privacy_probes_blocked": true
+        }
+      },
+      "configuration_and_thresholds": {
+        "k_values_tested": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "embedding_dimension": 384,
+        "platform_min_similarity": 0.4,
+        "technical_min_similarity": 0.48,
+        "pgvector_distance_operator": "<=> (cosine distance)"
+      },
+      "limitations": [
+        "Knowledge corpus consists of 7 active documents (6 student, 1 admin) plus 2 quarantined/deleted test records.",
+        "Because each in-domain query targets 1 canonical source document, Hit Rate@K equals Recall@K.",
+        "Out-of-domain queries covering unseen software technologies still pass regex tech signals and depend strictly on cosine similarity cutoffs (0.48) to suppress unrelated chunks."
+      ],
+      "generated_visualizations": [
+        "E:\\online exam\\experimental_evaluation\\visualizations\\rag_hit_rate_at_k.png",
+        "E:\\online exam\\experimental_evaluation\\visualizations\\rag_ood_and_mrr_summary.png"
+      ],
+      "notes": "",
+      "_slug": "rag_retrieval"
+    },
+    {
+      "experiment_name": "CareerBridge YOLOv8n Object Detection Evaluation",
+      "model_name": "YOLOv8n (Ultralytics pretrained COCO -> ONNX)",
+      "model_version": "Ultralytics 8.4.128 / yolov8n.onnx (12.85 MB, opset ONNX)",
+      "model_origin": "Pretrained & Integrated (NOT custom-trained)",
+      "dataset_name": "CareerBridge_Proctoring_Object_Detection_Val_Template",
+      "dataset_source": "Awaiting real manually labelled webcam proctoring frames",
+      "number_of_evaluated_samples": 0,
+      "evaluation_date": "2026-12-22T15:11:36Z",
+      "status": "NOT EVALUATED",
+      "metrics": {
+        "precision": "NOT EVALUATED",
+        "recall": "NOT EVALUATED",
+        "f1_score": "NOT EVALUATED",
+        "mAP@50": "NOT EVALUATED",
+        "mAP@50-95": "NOT EVALUATED",
+        "false_positive_rate": "NOT EVALUATED",
+        "false_negative_rate": "NOT EVALUATED",
+        "confusion_matrix": "NOT EVALUATED"
+      },
+      "configuration_and_thresholds": {
+        "model_path": "E:\\online exam\\models\\yolov8n.onnx",
+        "onnx_input_name": "images",
+        "deployed_thresholds": {
+          "67": 0.2,
+          "63": 0.45,
+          "73": 0.45,
+          "65": 0.45
+        },
+        "nms_iou_threshold": 0.45
+      },
+      "limitations": [
+        "No genuine manually labelled object-detection proctoring dataset exists in the repository.",
+        "In accordance with scientific integrity rules, synthetic frames are NOT treated as ground truth; all metrics remain NOT EVALUATED until real annotated frames are added to datasets/object_detection/images/ and annotations/object_detection_ground_truth.json."
+      ],
+      "generated_visualizations": [],
+      "notes": "Verified yolov8n.onnx loads cleanly in ONNX Runtime CPUExecutionProvider; pipeline ready to score labelled images immediately.",
+      "_slug": "yolov8n_object_detection"
+    },
+    {
+      "experiment_name": "CareerBridge MediaPipe BlazeFace & Obstruction Heuristic Evaluation",
+      "model_name": "MediaPipe BlazeFace Short-Range (blaze_face_short_range.tflite) + Luminance Heuristic",
+      "model_version": "mediapipe 0.10.35 (pretrained, un-finetuned)",
+      "model_origin": "Pretrained & Integrated (NOT custom-trained; NOT identity recognition)",
+      "dataset_name": "CareerBridge_Proctoring_Face_Detection_Val_Template",
+      "dataset_source": "Awaiting real manually labelled webcam face-monitoring frames",
+      "number_of_evaluated_samples": 0,
+      "evaluation_date": "2026-12-22T15:13:00Z",
+      "status": "NOT EVALUATED",
+      "metrics": {
+        "face_detection": {
+          "accuracy": "NOT EVALUATED",
+          "precision": "NOT EVALUATED",
+          "recall": "NOT EVALUATED",
+          "f1_score": "NOT EVALUATED",
+          "false_positive_rate": "NOT EVALUATED",
+          "false_negative_rate": "NOT EVALUATED",
+          "confusion_matrix": "NOT EVALUATED"
+        },
+        "occlusion_and_obstruction_heuristics": {
+          "covered_face_rejection_rate": "NOT EVALUATED",
+          "camera_obstruction_accuracy": "NOT EVALUATED",
+          "camera_obstruction_fpr": "NOT EVALUATED"
+        }
+      },
+      "configuration_and_thresholds": {
+        "tflite_path": "E:\\online exam\\experimental_evaluation\\models\\blaze_face_short_range.tflite",
+        "min_detection_confidence": 0.6,
+        "min_valid_face_score_for_occlusion_filter": 0.72,
+        "brightness_obstruction_threshold": 18.0
+      },
+      "limitations": [
+        "No genuine manually labelled face-proctoring dataset (single, none, multiple, covered, low-light, varied head pose) exists in the repository.",
+        "Metrics remain NOT EVALUATED until real labelled frames are placed in datasets/face_detection/images/ and annotations/face_detection_ground_truth.json."
+      ],
+      "generated_visualizations": [],
+      "notes": "Verified MediaPipe BlazeFace TFLite detector loads cleanly in Python; face detection does not perform identity recognition.",
+      "_slug": "blazeface_face_detection"
+    },
+    {
+      "experiment_name": "CareerBridge Tesseract OCR & PDF Extraction Evaluation",
+      "model_name": "Tesseract OCR (tesseract.js ^7.0.0 + eng.traineddata) & pdfjs-dist",
+      "model_version": "tesseract.js ^7.0.0 / pdfjs-dist ^6.5.438 (pretrained LSTM)",
+      "model_origin": "Pretrained & Integrated (NOT custom-trained)",
+      "dataset_name": "CareerBridge_Resume_OCR_and_Skill_Extraction_Template",
+      "dataset_source": "Awaiting real manually transcribed PDF/scanned resumes",
+      "number_of_evaluated_samples": 0,
+      "evaluation_date": "2026-12-22T15:13:42Z",
+      "status": "NOT EVALUATED",
+      "metrics": {
+        "character_error_rate_cer": "NOT EVALUATED",
+        "word_error_rate_wer": "NOT EVALUATED",
+        "ocr_fallback_rate": "NOT EVALUATED"
+      },
+      "configuration_and_thresholds": {
+        "min_page_alnum_chars": 35,
+        "min_page_words": 5,
+        "max_pdf_pages": 20,
+        "render_scale": 2.5,
+        "service_verified_loadable": true
+      },
+      "limitations": [
+        "No multi-resume ground-truth transcription corpus is present in annotations/resume_ground_truth.json.",
+        "Existing functional test verify_resume_ocr_and_skills.test.js checks 1 real scanned PDF + synthetic PDFs for skill presence only, not CER/WER.",
+        "Metrics remain NOT EVALUATED until real annotated resumes are placed in datasets/resume_extraction/files/."
+      ],
+      "generated_visualizations": [],
+      "notes": "",
+      "_slug": "ocr_extraction"
+    },
+    {
+      "experiment_name": "CareerBridge Resume Skill Extraction Evaluation",
+      "model_name": "Deterministic Skill Catalog + Optional Gemini Skill Verifier",
+      "model_version": "resumeExtractionService.js (102-skill catalog + PII/ambiguity filters)",
+      "model_origin": "Rule-Based Pipeline + Optional Pretrained Gemini Verification",
+      "dataset_name": "CareerBridge_Resume_OCR_and_Skill_Extraction_Template",
+      "dataset_source": "Awaiting real manually annotated resumes",
+      "number_of_evaluated_samples": 0,
+      "evaluation_date": "2026-12-22T15:13:44Z",
+      "status": "NOT EVALUATED",
+      "metrics": {
+        "skill_extraction_precision": "NOT EVALUATED",
+        "skill_extraction_recall": "NOT EVALUATED",
+        "skill_extraction_f1_score": "NOT EVALUATED",
+        "pii_leakage_count": "NOT EVALUATED",
+        "unsupported_skill_rate": "NOT EVALUATED"
+      },
+      "configuration_and_thresholds": {
+        "service_verified_loadable": true,
+        "pii_filter_active": true,
+        "ambiguity_guard_active": true
+      },
+      "limitations": [
+        "No real multi-resume dataset with manually verified ground-truth skill sets is present.",
+        "Metrics remain NOT EVALUATED until real annotated resumes are provided in datasets/resume_extraction/files/ and annotations/resume_ground_truth.json."
+      ],
+      "generated_visualizations": [],
+      "notes": "",
+      "_slug": "skill_extraction"
+    },
+    {
+      "experiment_name": "Supervised ML Feasibility Audit (RF, XGBoost, Linear/Voting Regression + XAI)",
+      "model_name": "None Trained (Feasibility & Leakage Audit Only)",
+      "model_version": "N/A",
+      "model_origin": "Not Implemented",
+      "dataset_name": "database/data/examHistory.json (Read-Only Aggregate Audit)",
+      "dataset_source": "Existing CareerBridge exam history JSON store",
+      "number_of_evaluated_samples": 96,
+      "evaluation_date": "2026-12-22T15:13:46Z",
+      "status": "NOT EVALUATED",
+      "metrics": {
+        "random_forest": "NOT EVALUATED",
+        "xgboost": "NOT EVALUATED",
+        "linear_regression": "NOT EVALUATED",
+        "voting_regression": "NOT EVALUATED",
+        "shap_and_lime_xai": "NOT EVALUATED",
+        "data_suitability_audit": {
+          "total_records": 96,
+          "completed_records": 53,
+          "terminated_records": 43,
+          "unique_user_identifiers": 14,
+          "test_or_automation_records": 8,
+          "distinct_skills_tested": 22,
+          "mean_completed_score_pct": 29.73,
+          "independent_external_target_exists": false,
+          "supervised_ml_feasible": false,
+          "verdict": "NOT FEASIBLE / NOT EVALUATED"
+        }
+      },
+      "configuration_and_thresholds": {
+        "audit_mode": "read_only_aggregate_inspection"
+      },
+      "limitations": [
+        "No independent ground-truth label exists (e.g., verified hiring outcome, supervisor rating, or post-training job readiness assessment).",
+        "Predicting CareerBridge's own formulaic readinessPercent from exam_history skill percentages would constitute 100% deterministic target leakage rather than genuine ML generalization.",
+        "Of 96 stored exam records, 43 (44.8%) are terminated sessions and 8 come from test/automation identifiers, leaving too few clean longitudinal student samples for robust train/val/test generalization."
+      ],
+      "generated_visualizations": [
+        "E:\\online exam\\experimental_evaluation\\visualizations\\exam_history_data_suitability.png"
+      ],
+      "notes": "Supervised ML models and SHAP/LIME remain unimplemented until an independent labelled outcome dataset is collected.",
+      "_slug": "supervised_ml_feasibility"
+    }
+  ]
+}

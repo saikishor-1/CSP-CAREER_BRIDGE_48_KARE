@@ -1,0 +1,17 @@
+{
+  "task": "explainable_ai",
+  "methods": {
+    "shap": {
+      "implementation_status": "IMPLEMENTED (dependency missing: shap not installed)",
+      "execution_status": "NOT EVALUATED",
+      "reason": "Cannot execute SHAP: `shap` package is not installed AND zero trained model artifacts exist (data sufficiency gate blocked training).",
+      "global_feature_importance": "NOT EVALUATED"
+    },
+    "lime": {
+      "implementation_status": "IMPLEMENTED (dependency missing: lime not installed)",
+      "execution_status": "NOT EVALUATED",
+      "reason": "Cannot execute LIME: `lime` package is not installed AND zero trained model artifacts exist (data sufficiency gate blocked training).",
+      "sample_local_explanation": "NOT EVALUATED"
+    }
+  }
+}

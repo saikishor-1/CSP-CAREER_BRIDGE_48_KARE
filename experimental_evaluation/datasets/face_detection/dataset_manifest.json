@@ -1,0 +1,17 @@
+{
+  "dataset_name": "CareerBridge_Proctoring_Face_Detection_Val_Template",
+  "status": "NOT_POPULATED_AWAITING_REAL_LABELLED_IMAGES",
+  "dataset_source": "Requires genuine webcam frames manually captured across consented subjects and annotated for face count, occlusion, lighting, and head pose.",
+  "number_of_samples": 0,
+  "required_conditions": [
+    "single_face",
+    "no_face",
+    "multiple_faces",
+    "partially_covered_face",
+    "low_light",
+    "different_face_positions",
+    "camera_obstructed_dark_frame"
+  ],
+  "train_val_test_separation": "BlazeFace short-range is a frozen pretrained TFLite checkpoint (no CareerBridge training); 100% of annotated images serve as an independent evaluation set.",
+  "note": "Face detection counts faces and checks occlusion/confidence heuristics ONLY; it does NOT perform identity recognition."
+}

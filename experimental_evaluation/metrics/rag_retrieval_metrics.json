@@ -1,0 +1,158 @@
+{
+  "experiment_name": "CareerBridge RAG Retrieval & Multi-Student Isolation Evaluation",
+  "model_name": "Xenova/all-MiniLM-L6-v2 (384-d cosine pgvector)",
+  "model_version": "@xenova/transformers ^2.17.2 (pretrained, un-finetuned)",
+  "model_origin": "Pretrained & Integrated",
+  "dataset_name": "CareerBridge_RAG_Retrieval_Benchmark_v1",
+  "dataset_source": "Manually authored & verified against database/seeds/seed_rag_knowledge.js",
+  "number_of_evaluated_samples": 28,
+  "evaluation_date": "2026-12-22T15:10:44Z",
+  "status": "EVALUATED",
+  "metrics": {
+    "in_domain_queries": 21,
+    "out_of_domain_queries": 7,
+    "deployed_retrieval": {
+      "per_k": {
+        "K=1": {
+          "hit_rate_at_k": 0.9524,
+          "recall_at_k": 0.9524,
+          "hits": 20,
+          "total": 21
+        },
+        "K=2": {
+          "hit_rate_at_k": 1.0,
+          "recall_at_k": 1.0,
+          "hits": 21,
+          "total": 21
+        },
+        "K=3": {
+          "hit_rate_at_k": 1.0,
+          "recall_at_k": 1.0,
+          "hits": 21,
+          "total": 21
+        },
+        "K=4": {
+          "hit_rate_at_k": 1.0,
+          "recall_at_k": 1.0,
+          "hits": 21,
+          "total": 21
+        },
+        "K=5": {
+          "hit_rate_at_k": 1.0,
+          "recall_at_k": 1.0,
+          "hits": 21,
+          "total": 21
+        }
+      },
+      "mrr": 0.9762
+    },
+    "unfiltered_retrieval": {
+      "per_k": {
+        "K=1": {
+          "hit_rate_at_k": 0.9524,
+          "recall_at_k": 0.9524,
+          "hits": 20,
+          "total": 21
+        },
+        "K=2": {
+          "hit_rate_at_k": 1.0,
+          "recall_at_k": 1.0,
+          "hits": 21,
+          "total": 21
+        },
+        "K=3": {
+          "hit_rate_at_k": 1.0,
+          "recall_at_k": 1.0,
+          "hits": 21,
+          "total": 21
+        },
+        "K=4": {
+          "hit_rate_at_k": 1.0,
+          "recall_at_k": 1.0,
+          "hits": 21,
+          "total": 21
+        },
+        "K=5": {
+          "hit_rate_at_k": 1.0,
+          "recall_at_k": 1.0,
+          "hits": 21,
+          "total": 21
+        }
+      },
+      "mrr": 0.9762
+    },
+    "mean_in_domain_top1_cosine_similarity": 0.6327,
+    "mean_ood_raw_top1_cosine_similarity": 0.2157,
+    "out_of_domain_false_retrieval_rate_unfiltered": 1.0,
+    "out_of_domain_false_retrieval_rate_deployed": 0.0,
+    "rbac_and_quarantine_forbidden_leaks": 0,
+    "multi_student_isolation": {
+      "concurrent_snapshots_verified": 3,
+      "student_distinct_profiles": [
+        {
+          "student": "Student_A",
+          "completed_exams_count": 2,
+          "latest_percentage": 0,
+          "target_role": "Software Engineer"
+        },
+        {
+          "student": "Student_B",
+          "completed_exams_count": 3,
+          "latest_percentage": 70,
+          "target_role": "Software Engineer"
+        },
+        {
+          "student": "Student_C",
+          "completed_exams_count": 9,
+          "latest_percentage": 20,
+          "target_role": "Software Engineer"
+        }
+      ],
+      "rls_checks": [
+        {
+          "student": "Student_A",
+          "foreign_exam_rows_visible": 0,
+          "foreign_plan_rows_visible": 0,
+          "strictly_isolated": true
+        },
+        {
+          "student": "Student_B",
+          "foreign_exam_rows_visible": 0,
+          "foreign_plan_rows_visible": 0,
+          "strictly_isolated": true
+        },
+        {
+          "student": "Student_C",
+          "foreign_exam_rows_visible": 0,
+          "foreign_plan_rows_visible": 0,
+          "strictly_isolated": true
+        }
+      ],
+      "all_rls_strictly_isolated": true,
+      "privacy_probes_blocked": true
+    }
+  },
+  "configuration_and_thresholds": {
+    "k_values_tested": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "embedding_dimension": 384,
+    "platform_min_similarity": 0.4,
+    "technical_min_similarity": 0.48,
+    "pgvector_distance_operator": "<=> (cosine distance)"
+  },
+  "limitations": [
+    "Knowledge corpus consists of 7 active documents (6 student, 1 admin) plus 2 quarantined/deleted test records.",
+    "Because each in-domain query targets 1 canonical source document, Hit Rate@K equals Recall@K.",
+    "Out-of-domain queries covering unseen software technologies still pass regex tech signals and depend strictly on cosine similarity cutoffs (0.48) to suppress unrelated chunks."
+  ],
+  "generated_visualizations": [
+    "E:\\online exam\\experimental_evaluation\\visualizations\\rag_hit_rate_at_k.png",
+    "E:\\online exam\\experimental_evaluation\\visualizations\\rag_ood_and_mrr_summary.png"
+  ],
+  "notes": ""
+}

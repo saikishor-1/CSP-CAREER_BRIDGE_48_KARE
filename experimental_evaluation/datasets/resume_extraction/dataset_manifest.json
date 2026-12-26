@@ -1,0 +1,15 @@
+{
+  "dataset_name": "CareerBridge_Resume_OCR_and_Skill_Extraction_Template",
+  "status": "NOT_POPULATED_AWAITING_REAL_ANNOTATED_RESUMES",
+  "dataset_source": "Requires real candidate/public resumes placed in datasets/resume_extraction/files/ with manually transcribed ground_truth_text and verified ground_truth_skills.",
+  "number_of_samples": 0,
+  "required_document_categories": [
+    "text_based_pdf",
+    "scanned_image_pdf",
+    "multipage_pdf",
+    "different_layouts_multicolumn",
+    "noisy_or_low_quality_scan"
+  ],
+  "train_val_test_separation": "Tesseract OCR (eng.traineddata) and deterministic regex/Gemini extraction use frozen pretrained/rule pipelines; 100% of annotated resumes serve as held-out evaluation.",
+  "privacy_rule": "Never commit real candidate PII resumes to source control; redact or use consented anonymized resumes."
+}

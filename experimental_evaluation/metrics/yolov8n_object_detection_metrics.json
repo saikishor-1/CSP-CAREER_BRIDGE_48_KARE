@@ -1,0 +1,38 @@
+{
+  "experiment_name": "CareerBridge YOLOv8n Object Detection Evaluation",
+  "model_name": "YOLOv8n (Ultralytics pretrained COCO -> ONNX)",
+  "model_version": "Ultralytics 8.4.128 / yolov8n.onnx (12.85 MB, opset ONNX)",
+  "model_origin": "Pretrained & Integrated (NOT custom-trained)",
+  "dataset_name": "CareerBridge_Proctoring_Object_Detection_Val_Template",
+  "dataset_source": "Awaiting real manually labelled webcam proctoring frames",
+  "number_of_evaluated_samples": 0,
+  "evaluation_date": "2026-12-22T15:11:36Z",
+  "status": "NOT EVALUATED",
+  "metrics": {
+    "precision": "NOT EVALUATED",
+    "recall": "NOT EVALUATED",
+    "f1_score": "NOT EVALUATED",
+    "mAP@50": "NOT EVALUATED",
+    "mAP@50-95": "NOT EVALUATED",
+    "false_positive_rate": "NOT EVALUATED",
+    "false_negative_rate": "NOT EVALUATED",
+    "confusion_matrix": "NOT EVALUATED"
+  },
+  "configuration_and_thresholds": {
+    "model_path": "E:\\online exam\\models\\yolov8n.onnx",
+    "onnx_input_name": "images",
+    "deployed_thresholds": {
+      "67": 0.2,
+      "63": 0.45,
+      "73": 0.45,
+      "65": 0.45
+    },
+    "nms_iou_threshold": 0.45
+  },
+  "limitations": [
+    "No genuine manually labelled object-detection proctoring dataset exists in the repository.",
+    "In accordance with scientific integrity rules, synthetic frames are NOT treated as ground truth; all metrics remain NOT EVALUATED until real annotated frames are added to datasets/object_detection/images/ and annotations/object_detection_ground_truth.json."
+  ],
+  "generated_visualizations": [],
+  "notes": "Verified yolov8n.onnx loads cleanly in ONNX Runtime CPUExecutionProvider; pipeline ready to score labelled images immediately."
+}

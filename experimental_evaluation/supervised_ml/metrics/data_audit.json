@@ -1,0 +1,81 @@
+{
+  "audited_at": "2026-12-22T15:27:59Z",
+  "dataset_source": "E:\\online exam\\database\\data\\examHistory.json",
+  "package_availability": {
+    "sklearn": {
+      "installed": true,
+      "version": "1.8.0"
+    },
+    "xgboost": {
+      "installed": false,
+      "version": null
+    },
+    "shap": {
+      "installed": false,
+      "version": null
+    },
+    "lime": {
+      "installed": false,
+      "version": null
+    },
+    "pandas": {
+      "installed": true,
+      "version": "3.0.0"
+    },
+    "numpy": {
+      "installed": true,
+      "version": "2.2.6"
+    },
+    "joblib": {
+      "installed": true,
+      "version": "1.5.3"
+    }
+  },
+  "dataset_statistics": {
+    "total_records": 96,
+    "completed_records": 53,
+    "terminated_records": 43,
+    "total_unique_users": 14,
+    "non_test_id_users": 8,
+    "non_test_completed_records": 45,
+    "longitudinal_completed_transitions": 37,
+    "explicit_test_id_records": 8,
+    "null_percentage_records": 2,
+    "missing_question_count_records": 2,
+    "top_3_users_record_share": 0.7396
+  },
+  "target_feasibility_analysis": [
+    {
+      "candidate_target": "External Job Readiness / Hiring Outcome",
+      "type": "Classification / Regression",
+      "valid_independent_label_exists": false,
+      "reason": "Neither examHistory.json nor public.exam_history stores employer outcomes, interview passes, or independent readiness evaluations. Stored readinessPercent is deterministically calculated from exam scores."
+    },
+    {
+      "candidate_target": "Same-Exam Score (percentage) or Pass/Fail (>=60%)",
+      "type": "Regression / Binary Classification",
+      "valid_independent_label_exists": false,
+      "reason": "Same-exam score is algebraically defined by correct / totalQuestions. Pre-exam fields alone (num_skills, total_questions, timestamp) lack sufficient independent predictive signal and suffer from small N / dev-test user skew."
+    },
+    {
+      "candidate_target": "Proctoring Termination (isTerminated)",
+      "type": "Binary Classification",
+      "valid_independent_label_exists": false,
+      "reason": "isTerminated is deterministically triggered by warnings.length >= 3 in useProctoringEngine.js (100% deterministic rule when warnings are present; excluding warnings leaves only N=14 users heavily dominated by dev testing)."
+    },
+    {
+      "candidate_target": "Next-Attempt Score / Score Delta (percentage_{t+1})",
+      "type": "Regression",
+      "valid_independent_label_exists": false,
+      "reason": "Only 37 consecutive completed transitions exist across 8 non-test-ID users (top 3 dev accounts produce 74.0% of all rows), far below the >= 100 transitions and >= 50 independent students required for GroupKFold generalization."
+    }
+  ],
+  "sufficient_for_meaningful_training": false,
+  "blocking_reasons": [
+    "Insufficient independent student population: only 14 total unique users (8 non-test-ID users), below minimum threshold of 50.",
+    "High sample concentration / dev-test skew: top 3 user identifiers generate 71/96 (74.0%) of all exam sessions; 8 records belong to explicit test IDs and 2 have missing/zero question counts.",
+    "Only 45 completed non-test rows and 37 repeat transitions exist (minimum required: 200 clean rows / 100 transitions).",
+    "No independent external ground-truth outcome label (e.g., job placement, technical interview result, or certified skill benchmark) exists in the database."
+  ],
+  "visualization": "E:\\online exam\\experimental_evaluation\\supervised_ml\\visualizations\\supervised_ml_data_sufficiency_audit.png"
+}

@@ -1,0 +1,35 @@
+{
+  "task": "supervised_classification",
+  "models": {
+    "random_forest_classifier": {
+      "implementation_status": "IMPLEMENTED",
+      "training_status": "NOT TRAINED",
+      "evaluation_status": "NOT EVALUATED",
+      "reason": "Blocked by data sufficiency gate: CareerBridge exam_history has insufficient independent labelled users/samples and no external ground-truth classification target.",
+      "metrics": {
+        "accuracy": "NOT EVALUATED",
+        "precision": "NOT EVALUATED",
+        "recall": "NOT EVALUATED",
+        "f1_score": "NOT EVALUATED",
+        "roc_auc": "NOT EVALUATED",
+        "confusion_matrix": "NOT EVALUATED"
+      },
+      "artifact_path": null
+    },
+    "xgboost_classifier": {
+      "implementation_status": "IMPLEMENTED (dependency missing: xgboost not installed)",
+      "training_status": "NOT TRAINED",
+      "evaluation_status": "NOT EVALUATED",
+      "reason": "Blocked by missing `xgboost` package in Python environment AND insufficient labelled data.",
+      "metrics": {
+        "accuracy": "NOT EVALUATED",
+        "precision": "NOT EVALUATED",
+        "recall": "NOT EVALUATED",
+        "f1_score": "NOT EVALUATED",
+        "roc_auc": "NOT EVALUATED",
+        "confusion_matrix": "NOT EVALUATED"
+      },
+      "artifact_path": null
+    }
+  }
+}

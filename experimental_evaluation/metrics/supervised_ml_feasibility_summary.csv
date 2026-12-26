@@ -1,0 +1,11 @@
+metric,value
+total_records,96
+completed_records,53
+terminated_records,43
+unique_user_identifiers,14
+test_or_automation_records,8
+distinct_skills_tested,22
+mean_completed_score_pct,29.73
+independent_external_target_exists,False
+supervised_ml_feasible,False
+verdict,NOT FEASIBLE / NOT EVALUATED

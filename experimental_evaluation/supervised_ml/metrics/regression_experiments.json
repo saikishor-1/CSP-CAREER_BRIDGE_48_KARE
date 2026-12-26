@@ -1,0 +1,31 @@
+{
+  "task": "supervised_regression",
+  "models": {
+    "linear_regression": {
+      "implementation_status": "IMPLEMENTED",
+      "training_status": "NOT TRAINED",
+      "evaluation_status": "NOT EVALUATED",
+      "reason": "Blocked by data sufficiency gate: no independent continuous ground-truth target and insufficient non-test student sample size.",
+      "metrics": {
+        "mae": "NOT EVALUATED",
+        "mse": "NOT EVALUATED",
+        "rmse": "NOT EVALUATED",
+        "r2_score": "NOT EVALUATED"
+      },
+      "artifact_path": null
+    },
+    "voting_regressor": {
+      "implementation_status": "IMPLEMENTED",
+      "training_status": "NOT TRAINED",
+      "evaluation_status": "NOT EVALUATED",
+      "reason": "Blocked by data sufficiency gate: no independent continuous ground-truth target and insufficient non-test student sample size.",
+      "metrics": {
+        "mae": "NOT EVALUATED",
+        "mse": "NOT EVALUATED",
+        "rmse": "NOT EVALUATED",
+        "r2_score": "NOT EVALUATED"
+      },
+      "artifact_path": null
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "experiment_name": "Supervised ML Feasibility Audit (RF, XGBoost, Linear/Voting Regression + XAI)",
+  "model_name": "None Trained (Feasibility & Leakage Audit Only)",
+  "model_version": "N/A",
+  "model_origin": "Not Implemented",
+  "dataset_name": "database/data/examHistory.json (Read-Only Aggregate Audit)",
+  "dataset_source": "Existing CareerBridge exam history JSON store",
+  "number_of_evaluated_samples": 96,
+  "evaluation_date": "2026-12-22T15:13:46Z",
+  "status": "NOT EVALUATED",
+  "metrics": {
+    "random_forest": "NOT EVALUATED",
+    "xgboost": "NOT EVALUATED",
+    "linear_regression": "NOT EVALUATED",
+    "voting_regression": "NOT EVALUATED",
+    "shap_and_lime_xai": "NOT EVALUATED",
+    "data_suitability_audit": {
+      "total_records": 96,
+      "completed_records": 53,
+      "terminated_records": 43,
+      "unique_user_identifiers": 14,
+      "test_or_automation_records": 8,
+      "distinct_skills_tested": 22,
+      "mean_completed_score_pct": 29.73,
+      "independent_external_target_exists": false,
+      "supervised_ml_feasible": false,
+      "verdict": "NOT FEASIBLE / NOT EVALUATED"
+    }
+  },
+  "configuration_and_thresholds": {
+    "audit_mode": "read_only_aggregate_inspection"
+  },
+  "limitations": [
+    "No independent ground-truth label exists (e.g., verified hiring outcome, supervisor rating, or post-training job readiness assessment).",
+    "Predicting CareerBridge's own formulaic readinessPercent from exam_history skill percentages would constitute 100% deterministic target leakage rather than genuine ML generalization.",
+    "Of 96 stored exam records, 43 (44.8%) are terminated sessions and 8 come from test/automation identifiers, leaving too few clean longitudinal student samples for robust train/val/test generalization."
+  ],
+  "generated_visualizations": [
+    "E:\\online exam\\experimental_evaluation\\visualizations\\exam_history_data_suitability.png"
+  ],
+  "notes": "Supervised ML models and SHAP/LIME remain unimplemented until an independent labelled outcome dataset is collected."
+}
