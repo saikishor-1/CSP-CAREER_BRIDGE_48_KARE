@@ -1,12 +1,14 @@
 # 🚀 CareerBridge
 
-### AI-Powered Skill Assessment & Personalized Learning Platform
+## AI-Powered Skill Assessment & Personalized Learning Platform
 
-\<p align="center">   \<strong>Bridging the Gap Between Skills and Careers.\</strong> \</p>
+**Bridging the Gap Between Skills and Careers.**
 
-\<p align="center">   An intelligent platform for skill evaluation, AI-powered examination, personalized learning, and career development. \</p>
+An intelligent platform for skill evaluation, AI-powered examination, personalized learning, and career development.
 
-\<p align="center">   \<a href="[https://csp-career-bridge-48-kare.vercel.app/](https://csp-career-bridge-48-kare.vercel.app/)">Live Demo\</a> •   \<a href="[https://github.com/saikishor-1/CSP-CAREER_BRIDGE_48_KARE](https://github.com/saikishor-1/CSP-CAREER_BRIDGE_48_KARE)">GitHub Repository\</a> \</p>
+🔗 **[Live Demo](https://csp-career-bridge-48-kare.vercel.app/)** | **[GitHub Repository](https://github.com/saikishor-1/CSP-CAREER_BRIDGE_48_KARE)**
+
+---
 
 ---
 
@@ -365,6 +367,4 @@ CareerBridge represents an effort to combine web development, artificial intelli
 
 ---
 
-\<p align="center">
-&#x20; \<strong>CareerBridge – Bridging the Gap Between Skills and Careers. 🚀\</strong>
-\</p>
+**CareerBridge – Bridging the Gap Between Skills and Careers. 🚀**
