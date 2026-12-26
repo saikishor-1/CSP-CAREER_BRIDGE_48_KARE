@@ -86,7 +86,8 @@ export default function ExamRoom() {
     try {
       const token = localStorage.getItem('token');
       if (examReferenceId && token) {
-        const startRes = await fetch('http://localhost:5000/api/exam/start', {
+        const apiBase = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
+        const startRes = await fetch(`${apiBase}/api/exam/start`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
           body: JSON.stringify({ examReferenceId })
@@ -118,7 +119,8 @@ export default function ExamRoom() {
     }
     try {
       const token = localStorage.getItem('token');
-      const res   = await fetch('http://localhost:5000/api/exam/submit', {
+      const apiBase = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
+      const res   = await fetch(`${apiBase}/api/exam/submit`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
         body: JSON.stringify({

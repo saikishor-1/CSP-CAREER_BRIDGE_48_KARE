@@ -17,7 +17,8 @@ export default function ResumeUpload({ token }) {
     formData.append('resume', file);
 
     try {
-      const res = await axios.post('http://localhost:5000/api/resume/upload', formData, {
+      const apiBase = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
+      const res = await axios.post(`${apiBase}/api/resume/upload`, formData, {
         headers: {
           'Content-Type': 'multipart/form-data',
           'Authorization': `Bearer ${token}`

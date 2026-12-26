@@ -23,7 +23,8 @@ export default function AdminReports() {
     setError('');
     try {
       const token = localStorage.getItem('adminToken');
-      const res = await fetch('http://localhost:5000/api/admin/reports', {
+      const apiBase = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
+      const res = await fetch(`${apiBase}/api/admin/reports`, {
         headers: { Authorization: `Bearer ${token}` }
       });
 

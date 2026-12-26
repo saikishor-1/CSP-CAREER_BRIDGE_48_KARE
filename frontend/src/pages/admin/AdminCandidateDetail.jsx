@@ -78,7 +78,8 @@ export default function AdminCandidateDetail() {
       setLoading(true);
       try {
         const token = localStorage.getItem('adminToken');
-        const res   = await fetch(`http://localhost:5000/api/admin/candidates/${examId}`, {
+        const apiBase = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
+        const res   = await fetch(`${apiBase}/api/admin/candidates/${examId}`, {
           headers: { Authorization: `Bearer ${token}` },
         });
         setData(await res.json());

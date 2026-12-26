@@ -68,7 +68,8 @@ export default function ChatbotWidget({ token: propToken }) {
 
     try {
       const token = activeToken || localStorage.getItem('token');
-      const res = await fetch('http://localhost:5000/api/chatbot/message', {
+      const apiBase = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
+      const res = await fetch(`${apiBase}/api/chatbot/message`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

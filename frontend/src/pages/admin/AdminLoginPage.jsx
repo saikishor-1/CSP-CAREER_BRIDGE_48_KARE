@@ -15,7 +15,8 @@ export default function AdminLoginPage({ setAdminToken }) {
     setLoading(true);
     setError('');
     try {
-      const res = await axios.post('http://localhost:5000/api/admin/login', form);
+      const apiBase = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
+      const res = await axios.post(`${apiBase}/api/admin/login`, form);
       const { token, user } = res.data;
       localStorage.setItem('adminToken', token);
       localStorage.setItem('adminUser', JSON.stringify(user));

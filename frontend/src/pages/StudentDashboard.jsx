@@ -44,7 +44,8 @@ export default function StudentDashboard({ setToken }) {
       try {
         const token = localStorage.getItem('token');
         if (!token) return;
-        const res = await axios.get('http://localhost:5000/api/result/history', {
+        const apiBase = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
+        const res = await axios.get(`${apiBase}/api/result/history`, {
           headers: { 'Authorization': `Bearer ${token}` }
         });
         if (res.data && res.data.length > 0) {
@@ -115,7 +116,8 @@ export default function StudentDashboard({ setToken }) {
 
     try {
       const token = localStorage.getItem('token');
-      const res = await axios.post('http://localhost:5000/api/resume/upload', formData, {
+      const apiBase = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
+      const res = await axios.post(`${apiBase}/api/resume/upload`, formData, {
         headers: {
           'Content-Type': 'multipart/form-data',
           'Authorization': `Bearer ${token}`

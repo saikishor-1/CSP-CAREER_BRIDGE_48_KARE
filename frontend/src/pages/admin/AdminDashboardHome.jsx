@@ -59,7 +59,8 @@ export default function AdminDashboardHome() {
     setLoading(true);
     try {
       const token = localStorage.getItem('adminToken');
-      const res   = await fetch('http://localhost:5000/api/admin/stats', {
+      const apiBase = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
+      const res   = await fetch(`${apiBase}/api/admin/stats`, {
         headers: { Authorization: `Bearer ${token}` },
       });
       const data = await res.json();

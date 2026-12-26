@@ -63,7 +63,8 @@ export default function AdminCandidates() {
       if (status !== 'All') params.set('status', status);
       if (secStatus !== 'All') params.set('securityStatus', secStatus);
       if (violType !== 'All') params.set('violationType', violType);
-      const res  = await fetch(`http://localhost:5000/api/admin/candidates?${params}`, {
+      const apiBase = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
+      const res  = await fetch(`${apiBase}/api/admin/candidates?${params}`, {
         headers: { Authorization: `Bearer ${token}` },
       });
       const data = await res.json();

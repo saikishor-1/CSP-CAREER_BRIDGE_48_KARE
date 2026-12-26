@@ -27,7 +27,8 @@ export default function SkillConfirm({ token }) {
 
     try {
       const targetRole = location.state?.targetRole || location.state?.role || null;
-      const res = await axios.post("http://localhost:5000/api/exam/generate", { skills, targetRole }, {
+      const apiBase = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
+      const res = await axios.post(`${apiBase}/api/exam/generate`, { skills, targetRole }, {
         headers: { "Authorization": `Bearer ${token}` }
       });
       

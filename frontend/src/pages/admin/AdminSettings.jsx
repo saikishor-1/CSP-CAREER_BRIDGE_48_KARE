@@ -35,7 +35,8 @@ export default function AdminSettings() {
     setMessage({ text: '', type: '' });
     try {
       const token = localStorage.getItem('adminToken');
-      const res = await fetch('http://localhost:5000/api/admin/settings', {
+      const apiBase = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
+      const res = await fetch(`${apiBase}/api/admin/settings`, {
         headers: { Authorization: `Bearer ${token}` }
       });
 
@@ -86,7 +87,8 @@ export default function AdminSettings() {
     setProfileSaving(true);
     try {
       const token = localStorage.getItem('adminToken');
-      const res = await fetch('http://localhost:5000/api/admin/settings/profile', {
+      const apiBase = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
+      const res = await fetch(`${apiBase}/api/admin/settings/profile`, {
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',
@@ -131,7 +133,8 @@ export default function AdminSettings() {
 
     try {
       const token = localStorage.getItem('adminToken');
-      const res = await fetch('http://localhost:5000/api/admin/settings/preferences', {
+      const apiBase = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
+      const res = await fetch(`${apiBase}/api/admin/settings/preferences`, {
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',

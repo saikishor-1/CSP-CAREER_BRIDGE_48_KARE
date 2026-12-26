@@ -26,7 +26,8 @@ export default function AdminResults() {
       if (statusFilter !== 'All') params.set('status', statusFilter);
       if (sortBy) params.set('sort', sortBy);
 
-      const res = await fetch(`http://localhost:5000/api/admin/results?${params}`, {
+      const apiBase = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
+      const res = await fetch(`${apiBase}/api/admin/results?${params}`, {
         headers: { Authorization: `Bearer ${token}` }
       });
 
