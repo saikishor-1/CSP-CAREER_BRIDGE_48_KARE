@@ -1,0 +1,8 @@
+{
+  "defaultExamDuration": 30,
+  "passingScoreThreshold": 60,
+  "maxWarningsAllowed": 2,
+  "strictProctoring": true,
+  "requireOtpRecovery": true,
+  "systemName": "CareerBridge Assessment Platform"
+}

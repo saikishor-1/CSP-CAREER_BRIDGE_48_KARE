@@ -1,0 +1,3351 @@
+{
+  "Python": [
+    {
+      "id": "py_001",
+      "question": "What is the purpose of a Python list?",
+      "options": {
+        "A": "To store multiple values in a single variable",
+        "B": "To compile Java code",
+        "C": "To create database tables only",
+        "D": "To design CSS styles"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "Python"
+    },
+    {
+      "id": "py_002",
+      "question": "Which of the following is used to define a block of code in Python?",
+      "options": {
+        "A": "Brackets",
+        "B": "Indentation",
+        "C": "Key",
+        "D": "Quotes"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Python"
+    },
+    {
+      "id": "py_003",
+      "question": "What is the output of print(2 ** 3)?",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "9",
+        "D": "12"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Python"
+    },
+    {
+      "id": "py_004",
+      "question": "Which keyword is used for function in Python language?",
+      "options": {
+        "A": "Function",
+        "B": "def",
+        "C": "Fun",
+        "D": "Define"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Python"
+    },
+    {
+      "id": "py_005",
+      "question": "Which of the following is not a core data type in Python programming?",
+      "options": {
+        "A": "Tuples",
+        "B": "Lists",
+        "C": "Class",
+        "D": "Dictionary"
+      },
+      "correct": "C",
+      "difficulty": "medium",
+      "skill": "Python"
+    },
+    {
+      "id": "py_006",
+      "question": "What is the difference between a tuple and a list in Python?",
+      "options": {
+        "A": "Lists are immutable, tuples are mutable",
+        "B": "Tuples are immutable, lists are mutable",
+        "C": "Both are immutable",
+        "D": "Both are mutable"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Python"
+    },
+    {
+      "id": "py_007",
+      "question": "Which built-in function returns the length of an object in Python?",
+      "options": {
+        "A": "count()",
+        "B": "length()",
+        "C": "len()",
+        "D": "size()"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "Python"
+    },
+    {
+      "id": "py_008",
+      "question": "How do you insert a single-line comment in Python?",
+      "options": {
+        "A": "// comment",
+        "B": "/* comment */",
+        "C": "# comment",
+        "D": "<!-- comment -->"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "Python"
+    },
+    {
+      "id": "py_009",
+      "question": "Which of the following method adds an item to the end of a Python list?",
+      "options": {
+        "A": "push()",
+        "B": "add()",
+        "C": "append()",
+        "D": "insert()"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "Python"
+    },
+    {
+      "id": "py_010",
+      "question": "What does the range(5) function generate in Python 3?",
+      "options": {
+        "A": "Numbers 1 to 5",
+        "B": "Numbers 0 to 4",
+        "C": "Numbers 0 to 5",
+        "D": "Numbers 1 to 4"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Python"
+    },
+    {
+      "id": "py_011",
+      "question": "Which keyword is used to handle exceptions in Python?",
+      "options": {
+        "A": "catch",
+        "B": "except",
+        "C": "try_catch",
+        "D": "error"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Python"
+    },
+    {
+      "id": "py_012",
+      "question": "What is dictionary comprehension syntax in Python?",
+      "options": {
+        "A": "{k: v for (k, v) in iterable}",
+        "B": "[k: v for k, v in iterable]",
+        "C": "(k, v for k, v in iterable)",
+        "D": "<k: v for k, v in iterable>"
+      },
+      "correct": "A",
+      "difficulty": "hard",
+      "skill": "Python"
+    },
+    {
+      "id": "py_013",
+      "question": "Which module in Python is used to work with regular expressions?",
+      "options": {
+        "A": "regex",
+        "B": "re",
+        "C": "pyregex",
+        "D": "regexp"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Python"
+    },
+    {
+      "id": "py_014",
+      "question": "What is the result of bool([]) in Python?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "None",
+        "D": "Error"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Python"
+    },
+    {
+      "id": "py_015",
+      "question": "What keyword is used to create a generator function in Python?",
+      "options": {
+        "A": "return",
+        "B": "yield",
+        "C": "generate",
+        "D": "next"
+      },
+      "correct": "B",
+      "difficulty": "hard",
+      "skill": "Python"
+    }
+  ],
+  "JavaScript": [
+    {
+      "id": "js_001",
+      "question": "Inside which HTML element do we put the JavaScript?",
+      "options": {
+        "A": "<javascript>",
+        "B": "<scripting>",
+        "C": "<script>",
+        "D": "<js>"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "JavaScript"
+    },
+    {
+      "id": "js_002",
+      "question": "How do you create a function in JavaScript?",
+      "options": {
+        "A": "function:myFunction()",
+        "B": "function myFunction()",
+        "C": "function = myFunction()",
+        "D": "myFunction():function"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "JavaScript"
+    },
+    {
+      "id": "js_003",
+      "question": "Which operator is used to assign a value to a variable?",
+      "options": {
+        "A": "*",
+        "B": "-",
+        "C": "=",
+        "D": "x"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "JavaScript"
+    },
+    {
+      "id": "js_004",
+      "question": "What is the correct way to write a JavaScript array?",
+      "options": {
+        "A": "var colors = 1 = (\"red\"), 2 = (\"green\")",
+        "B": "var colors = [\"red\", \"green\", \"blue\"]",
+        "C": "var colors = (1:\"red\", 2:\"green\")",
+        "D": "var colors = \"red\", \"green\""
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "JavaScript"
+    },
+    {
+      "id": "js_005",
+      "question": "How do you find the number with the highest value of x and y?",
+      "options": {
+        "A": "Math.ceil(x, y)",
+        "B": "Math.max(x, y)",
+        "C": "ceil(x, y)",
+        "D": "top(x, y)"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "JavaScript"
+    },
+    {
+      "id": "js_006",
+      "question": "Which keyword declares a block-scoped variable in JavaScript?",
+      "options": {
+        "A": "var",
+        "B": "let",
+        "C": "global",
+        "D": "int"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "JavaScript"
+    },
+    {
+      "id": "js_007",
+      "question": "What is the output of typeof NaN in JavaScript?",
+      "options": {
+        "A": "undefined",
+        "B": "number",
+        "C": "object",
+        "D": "string"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "JavaScript"
+    },
+    {
+      "id": "js_008",
+      "question": "Which method converts a JSON string into a JavaScript object?",
+      "options": {
+        "A": "JSON.stringify()",
+        "B": "JSON.parse()",
+        "C": "JSON.toObject()",
+        "D": "JSON.convert()"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "JavaScript"
+    },
+    {
+      "id": "js_009",
+      "question": "Which method adds elements to the end of an array and returns the new length?",
+      "options": {
+        "A": "pop()",
+        "B": "push()",
+        "C": "shift()",
+        "D": "unshift()"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "JavaScript"
+    },
+    {
+      "id": "js_010",
+      "question": "What does strict mode ('use strict') do in JavaScript?",
+      "options": {
+        "A": "Enforces strict typing",
+        "B": "Prevents accidental global variables and throws errors for unsafe actions",
+        "C": "Compiles JS to C++",
+        "D": "Disables DOM manipulation"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "JavaScript"
+    },
+    {
+      "id": "js_011",
+      "question": "Which method creates a new array with results of calling a function on every element?",
+      "options": {
+        "A": "forEach()",
+        "B": "filter()",
+        "C": "map()",
+        "D": "reduce()"
+      },
+      "correct": "C",
+      "difficulty": "medium",
+      "skill": "JavaScript"
+    },
+    {
+      "id": "js_012",
+      "question": "What is a Closure in JavaScript?",
+      "options": {
+        "A": "A function bundled together with references to its surrounding state",
+        "B": "A method to close browser windows",
+        "C": "An HTML tag",
+        "D": "A database connection"
+      },
+      "correct": "A",
+      "difficulty": "hard",
+      "skill": "JavaScript"
+    },
+    {
+      "id": "js_013",
+      "question": "Which keyword returns a Promise in an async function automatically?",
+      "options": {
+        "A": "await",
+        "B": "async",
+        "C": "yield",
+        "D": "then"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "JavaScript"
+    },
+    {
+      "id": "js_014",
+      "question": "What is event bubbling in JavaScript?",
+      "options": {
+        "A": "Events firing from target element up through ancestors",
+        "B": "Events firing from top window down to target",
+        "C": "Creating popups",
+        "D": "Animations on click"
+      },
+      "correct": "A",
+      "difficulty": "hard",
+      "skill": "JavaScript"
+    },
+    {
+      "id": "js_015",
+      "question": "Which operator performs strict equality comparison without type coercion?",
+      "options": {
+        "A": "==",
+        "B": "===",
+        "C": "=",
+        "D": "!="
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "JavaScript"
+    }
+  ],
+  "React": [
+    {
+      "id": "react_001",
+      "question": "What is used in React to increase performance?",
+      "options": {
+        "A": "Virtual DOM",
+        "B": "Original DOM",
+        "C": "Both A and B",
+        "D": "None of the above"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "React"
+    },
+    {
+      "id": "react_002",
+      "question": "What is a state in React?",
+      "options": {
+        "A": "A permanent storage.",
+        "B": "Internal storage of the component.",
+        "C": "External storage of the component.",
+        "D": "None of the above."
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "React"
+    },
+    {
+      "id": "react_003",
+      "question": "What are the two ways to handle data in React?",
+      "options": {
+        "A": "State & Props",
+        "B": "Services & Components",
+        "C": "State & Services",
+        "D": "State & Component"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "React"
+    },
+    {
+      "id": "react_004",
+      "question": "Which of the following is used to pass data to a component from outside in React?",
+      "options": {
+        "A": "setState",
+        "B": "render with arguments",
+        "C": "props",
+        "D": "PropTypes"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "React"
+    },
+    {
+      "id": "react_005",
+      "question": "Which hook is used to perform side effects in a functional component?",
+      "options": {
+        "A": "useState",
+        "B": "useEffect",
+        "C": "useContext",
+        "D": "useReducer"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "React"
+    },
+    {
+      "id": "react_006",
+      "question": "What is JSX in React?",
+      "options": {
+        "A": "JavaScript XML extension allowing HTML-like syntax",
+        "B": "A backend database",
+        "C": "A CSS framework",
+        "D": "A build compiler tool"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "React"
+    },
+    {
+      "id": "react_007",
+      "question": "Why is the key prop needed when rendering lists in React?",
+      "options": {
+        "A": "To style list items",
+        "B": "To identify which items have changed, been added, or removed",
+        "C": "To sort elements alphabetically",
+        "D": "To bind event listeners"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "React"
+    },
+    {
+      "id": "react_008",
+      "question": "Which hook provides access to the DOM node or mutable value across renders?",
+      "options": {
+        "A": "useMemo",
+        "B": "useCallback",
+        "C": "useRef",
+        "D": "useState"
+      },
+      "correct": "C",
+      "difficulty": "medium",
+      "skill": "React"
+    },
+    {
+      "id": "react_009",
+      "question": "What is the purpose of React.memo()?",
+      "options": {
+        "A": "To memoize state updates",
+        "B": "To prevent re-rendering when props have not changed",
+        "C": "To write memory logs",
+        "D": "To fetch API data"
+      },
+      "correct": "B",
+      "difficulty": "hard",
+      "skill": "React"
+    },
+    {
+      "id": "react_010",
+      "question": "Which hook returns a memoized callback function?",
+      "options": {
+        "A": "useMemo",
+        "B": "useCallback",
+        "C": "useContext",
+        "D": "useEffect"
+      },
+      "correct": "B",
+      "difficulty": "hard",
+      "skill": "React"
+    },
+    {
+      "id": "react_011",
+      "question": "What is Context API used for in React?",
+      "options": {
+        "A": "Global state management without prop drilling",
+        "B": "Database storage",
+        "C": "Styling components",
+        "D": "Server routing"
+      },
+      "correct": "A",
+      "difficulty": "medium",
+      "skill": "React"
+    },
+    {
+      "id": "react_012",
+      "question": "What hook should be used for complex state logic with actions?",
+      "options": {
+        "A": "useState",
+        "B": "useReducer",
+        "C": "useEffect",
+        "D": "useLayoutEffect"
+      },
+      "correct": "B",
+      "difficulty": "hard",
+      "skill": "React"
+    },
+    {
+      "id": "react_013",
+      "question": "What does lifting state up mean in React?",
+      "options": {
+        "A": "Moving state to a common ancestor component",
+        "B": "Deleting state",
+        "C": "Saving state to LocalStorage",
+        "D": "Using Redux"
+      },
+      "correct": "A",
+      "difficulty": "medium",
+      "skill": "React"
+    },
+    {
+      "id": "react_014",
+      "question": "Which component lifecycle phase does useEffect with empty dependency array [] represent?",
+      "options": {
+        "A": "ComponentDidUpdate",
+        "B": "ComponentDidMount",
+        "C": "ComponentWillUnmount",
+        "D": "Constructor"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "React"
+    },
+    {
+      "id": "react_015",
+      "question": "What is Controlled Component in React?",
+      "options": {
+        "A": "Form element whose value is controlled by React state",
+        "B": "A component with security permissions",
+        "C": "A class component",
+        "D": "A button with disable attribute"
+      },
+      "correct": "A",
+      "difficulty": "medium",
+      "skill": "React"
+    }
+  ],
+  "SQL": [
+    {
+      "id": "sql_001",
+      "question": "What does SQL stand for?",
+      "options": {
+        "A": "Strong Question Language",
+        "B": "Structured Query Language",
+        "C": "Structured Question Language",
+        "D": "Strong Query Language"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "SQL"
+    },
+    {
+      "id": "sql_002",
+      "question": "Which SQL statement is used to extract data from a database?",
+      "options": {
+        "A": "SELECT",
+        "B": "GET",
+        "C": "OPEN",
+        "D": "EXTRACT"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "SQL"
+    },
+    {
+      "id": "sql_003",
+      "question": "Which SQL statement is used to update data in a database?",
+      "options": {
+        "A": "MODIFY",
+        "B": "SAVE AS",
+        "C": "UPDATE",
+        "D": "SAVE"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "SQL"
+    },
+    {
+      "id": "sql_004",
+      "question": "Which SQL statement is used to delete data from a database?",
+      "options": {
+        "A": "REMOVE",
+        "B": "DELETE",
+        "C": "COLLAPSE",
+        "D": "DROP"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "SQL"
+    },
+    {
+      "id": "sql_005",
+      "question": "Which SQL statement is used to insert new data in a database?",
+      "options": {
+        "A": "ADD RECORD",
+        "B": "INSERT INTO",
+        "C": "INSERT NEW",
+        "D": "ADD NEW"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "SQL"
+    },
+    {
+      "id": "sql_006",
+      "question": "Which SQL clause is used to filter records?",
+      "options": {
+        "A": "WHERE",
+        "B": "SEARCH",
+        "C": "FIND",
+        "D": "FILTER"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "SQL"
+    },
+    {
+      "id": "sql_007",
+      "question": "Which JOIN returns all records when there is a match in either left or right table?",
+      "options": {
+        "A": "INNER JOIN",
+        "B": "LEFT JOIN",
+        "C": "FULL OUTER JOIN",
+        "D": "RIGHT JOIN"
+      },
+      "correct": "C",
+      "difficulty": "medium",
+      "skill": "SQL"
+    },
+    {
+      "id": "sql_008",
+      "question": "Which SQL clause is used to aggregate data by groups?",
+      "options": {
+        "A": "ORDER BY",
+        "B": "GROUP BY",
+        "C": "SORT BY",
+        "D": "CLUSTER BY"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "SQL"
+    },
+    {
+      "id": "sql_009",
+      "question": "Which clause is used to filter groups created by GROUP BY?",
+      "options": {
+        "A": "WHERE",
+        "B": "HAVING",
+        "C": "FILTER",
+        "D": "LIMIT"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "SQL"
+    },
+    {
+      "id": "sql_010",
+      "question": "Which constraint enforces uniqueness of column values?",
+      "options": {
+        "A": "CHECK",
+        "B": "UNIQUE",
+        "C": "FOREIGN KEY",
+        "D": "DEFAULT"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "SQL"
+    },
+    {
+      "id": "sql_011",
+      "question": "What is the difference between UNION and UNION ALL in SQL?",
+      "options": {
+        "A": "UNION removes duplicate rows, UNION ALL keeps duplicates",
+        "B": "UNION ALL removes duplicates",
+        "C": "They are identical",
+        "D": "UNION works only on integers"
+      },
+      "correct": "A",
+      "difficulty": "medium",
+      "skill": "SQL"
+    },
+    {
+      "id": "sql_012",
+      "question": "What function is used to count the number of rows in SQL?",
+      "options": {
+        "A": "SUM()",
+        "B": "COUNT()",
+        "C": "TOTAL()",
+        "D": "ROWCOUNT()"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "SQL"
+    },
+    {
+      "id": "sql_013",
+      "question": "Which keyword sorts the result set in descending order?",
+      "options": {
+        "A": "ASC",
+        "B": "DESC",
+        "C": "DOWN",
+        "D": "REVERSE"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "SQL"
+    },
+    {
+      "id": "sql_014",
+      "question": "What is a Foreign Key in SQL?",
+      "options": {
+        "A": "A field that uniquely identifies each row in its own table",
+        "B": "A field that refers to Primary Key in another table",
+        "C": "An encryption key",
+        "D": "An index key"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "SQL"
+    },
+    {
+      "id": "sql_015",
+      "question": "Which SQL command is used to drop an existing table permanently?",
+      "options": {
+        "A": "DELETE TABLE",
+        "B": "REMOVE TABLE",
+        "C": "DROP TABLE",
+        "D": "TRUNCATE TABLE"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "SQL"
+    }
+  ],
+  "Java": [
+    {
+      "id": "java_001",
+      "question": "What is the correct entry point method signature for a standard Java application?",
+      "options": {
+        "A": "public static void main(String[] args)",
+        "B": "public void main(String args)",
+        "C": "static void main(String[] args)",
+        "D": "public static int main(String[] args)"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "Java"
+    },
+    {
+      "id": "java_002",
+      "question": "Which component of Java is responsible for running bytecode and managing memory?",
+      "options": {
+        "A": "JDK",
+        "B": "JVM",
+        "C": "JRE",
+        "D": "JDB"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Java"
+    },
+    {
+      "id": "java_003",
+      "question": "Which keyword is used by a Java class to inherit another class?",
+      "options": {
+        "A": "implements",
+        "B": "inherits",
+        "C": "extends",
+        "D": "super"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "Java"
+    },
+    {
+      "id": "java_004",
+      "question": "Which keyword is used to declare an interface contract implementation in Java?",
+      "options": {
+        "A": "implements",
+        "B": "extends",
+        "C": "using",
+        "D": "interface"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "Java"
+    },
+    {
+      "id": "java_005",
+      "question": "Which collection class in Java allows one null key and multiple null values?",
+      "options": {
+        "A": "Hashtable",
+        "B": "TreeMap",
+        "C": "HashMap",
+        "D": "ConcurrentHashMap"
+      },
+      "correct": "C",
+      "difficulty": "medium",
+      "skill": "Java"
+    },
+    {
+      "id": "java_006",
+      "question": "What is the default value of a boolean primitive field in Java?",
+      "options": {
+        "A": "true",
+        "B": "false",
+        "C": "null",
+        "D": "0"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Java"
+    },
+    {
+      "id": "java_007",
+      "question": "Which unchecked exception is thrown when attempting to call a method on a null reference?",
+      "options": {
+        "A": "ClassNotFoundException",
+        "B": "NullPointerException",
+        "C": "IllegalArgumentException",
+        "D": "IllegalStateException"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Java"
+    },
+    {
+      "id": "java_008",
+      "question": "What does String immutability mean in Java?",
+      "options": {
+        "A": "String variables cannot be reassigned",
+        "B": "String objects cannot be modified once created in memory",
+        "C": "Strings are stored in stack memory",
+        "D": "Strings cannot be concatenated"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Java"
+    },
+    {
+      "id": "java_009",
+      "question": "Which keyword prevents a method from being overridden in Java?",
+      "options": {
+        "A": "static",
+        "B": "abstract",
+        "C": "final",
+        "D": "volatile"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "Java"
+    },
+    {
+      "id": "java_010",
+      "question": "Which interface is the root of the Java Collection hierarchy (excluding Map)?",
+      "options": {
+        "A": "List",
+        "B": "Collection",
+        "C": "Iterable",
+        "D": "Set"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Java"
+    },
+    {
+      "id": "java_011",
+      "question": "What is the difference between final, finally, and finalize in Java?",
+      "options": {
+        "A": "final is a modifier, finally is a try-catch block, finalize is an Object method",
+        "B": "They are identical keywords",
+        "C": "finally is for constants, final is for exception handling",
+        "D": "finalize prevents inheritance"
+      },
+      "correct": "A",
+      "difficulty": "medium",
+      "skill": "Java"
+    },
+    {
+      "id": "java_012",
+      "question": "Which class is thread-safe for mutable string operations in Java?",
+      "options": {
+        "A": "StringBuilder",
+        "B": "StringBuffer",
+        "C": "String",
+        "D": "CharBuffer"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Java"
+    },
+    {
+      "id": "java_013",
+      "question": "What does the transient keyword do when applied to a class field in Java?",
+      "options": {
+        "A": "Makes the field thread-safe",
+        "B": "Prevents the field from being serialized",
+        "C": "Stores the field in memory cache",
+        "D": "Makes the field constant"
+      },
+      "correct": "B",
+      "difficulty": "hard",
+      "skill": "Java"
+    },
+    {
+      "id": "java_014",
+      "question": "Runtime polymorphism in Java is achieved through which mechanism?",
+      "options": {
+        "A": "Method Overloading",
+        "B": "Method Overriding",
+        "C": "Operator Overloading",
+        "D": "Interface Casting"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Java"
+    },
+    {
+      "id": "java_015",
+      "question": "Which Java 8 feature allows treating code as method arguments or functions?",
+      "options": {
+        "A": "Generics",
+        "B": "Lambda Expressions",
+        "C": "Annotations",
+        "D": "Reflection"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Java"
+    }
+  ],
+  "C++": [
+    {
+      "id": "cpp_001",
+      "question": "Which operator is used to allocate dynamic memory in C++?",
+      "options": {
+        "A": "malloc",
+        "B": "new",
+        "C": "alloc",
+        "D": "create"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "C++"
+    },
+    {
+      "id": "cpp_002",
+      "question": "Which operator is used to deallocate dynamic memory allocated with new in C++?",
+      "options": {
+        "A": "free",
+        "B": "delete",
+        "C": "remove",
+        "D": "destruct"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "C++"
+    },
+    {
+      "id": "cpp_003",
+      "question": "What is a constructor in C++?",
+      "options": {
+        "A": "A special member function executed when an object is instantiated",
+        "B": "A function that destroys objects",
+        "C": "A built-in data type",
+        "D": "A compiler directive"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "C++"
+    },
+    {
+      "id": "cpp_004",
+      "question": "What is a destructor syntax in C++ for class MyClass?",
+      "options": {
+        "A": "void MyClass()",
+        "B": "~MyClass()",
+        "C": "delete MyClass()",
+        "D": "destroy MyClass()"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "C++"
+    },
+    {
+      "id": "cpp_005",
+      "question": "What is a virtual function used for in C++?",
+      "options": {
+        "A": "Static memory allocation",
+        "B": "Runtime polymorphism / dynamic binding",
+        "C": "Private inheritance",
+        "D": "Template instantiation"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "C++"
+    },
+    {
+      "id": "cpp_006",
+      "question": "Which header file is required to use std::cout and std::cin in C++?",
+      "options": {
+        "A": "<stdio.h>",
+        "B": "<iostream>",
+        "C": "<stream>",
+        "D": "<console>"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "C++"
+    },
+    {
+      "id": "cpp_007",
+      "question": "What does a const member function promise in C++?",
+      "options": {
+        "A": "It cannot return any value",
+        "B": "It will not modify non-mutable member variables of the object",
+        "C": "It can only accept const arguments",
+        "D": "It runs in compile time only"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "C++"
+    },
+    {
+      "id": "cpp_008",
+      "question": "What does the RAII idiom stand for in C++ programming?",
+      "options": {
+        "A": "Resource Acquisition Is Initialization",
+        "B": "Random Access Memory Allocation",
+        "C": "Runtime Application Interface Infrastructure",
+        "D": "Recursive Array Index Initialization"
+      },
+      "correct": "A",
+      "difficulty": "hard",
+      "skill": "C++"
+    },
+    {
+      "id": "cpp_009",
+      "question": "Which C++ STL container represents a dynamic contiguous array?",
+      "options": {
+        "A": "std::list",
+        "B": "std::vector",
+        "C": "std::map",
+        "D": "std::set"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "C++"
+    },
+    {
+      "id": "cpp_010",
+      "question": "What is a reference in C++ (int &ref = x)?",
+      "options": {
+        "A": "A pointer holding address offset",
+        "B": "An alias for an existing variable",
+        "C": "A deep copy of the variable",
+        "D": "A constant expression"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "C++"
+    },
+    {
+      "id": "cpp_011",
+      "question": "Which keyword allows writing generic functions or classes in C++?",
+      "options": {
+        "A": "generic",
+        "B": "template",
+        "C": "typename_alias",
+        "D": "macro"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "C++"
+    },
+    {
+      "id": "cpp_012",
+      "question": "What smart pointer in C++11 guarantees exclusive single ownership of a resource?",
+      "options": {
+        "A": "std::shared_ptr",
+        "B": "std::unique_ptr",
+        "C": "std::weak_ptr",
+        "D": "std::auto_ptr"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "C++"
+    },
+    {
+      "id": "cpp_013",
+      "question": "What is std::move used for in C++11?",
+      "options": {
+        "A": "Copying memory buffers",
+        "B": "Casting an lvalue to an rvalue reference to enable move semantics",
+        "C": "Moving threads across CPUs",
+        "D": "Reallocating vectors"
+      },
+      "correct": "B",
+      "difficulty": "hard",
+      "skill": "C++"
+    },
+    {
+      "id": "cpp_014",
+      "question": "What does the inline keyword suggest to the C++ compiler?",
+      "options": {
+        "A": "Store function in GPU memory",
+        "B": "Replace function call site with function body to eliminate call overhead",
+        "C": "Disable optimization",
+        "D": "Force asynchronous execution"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "C++"
+    },
+    {
+      "id": "cpp_015",
+      "question": "What is a pure virtual function in C++?",
+      "options": {
+        "A": "A virtual function assigned = 0 requiring derived class implementation",
+        "B": "A function with no return type",
+        "C": "A static inline function",
+        "D": "A constructor with no parameters"
+      },
+      "correct": "A",
+      "difficulty": "hard",
+      "skill": "C++"
+    }
+  ],
+  "C": [
+    {
+      "id": "c_001",
+      "question": "Which function is used to allocate uninitialized dynamic memory in C?",
+      "options": {
+        "A": "calloc()",
+        "B": "malloc()",
+        "C": "realloc()",
+        "D": "alloc()"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "C"
+    },
+    {
+      "id": "c_002",
+      "question": "Which function is used to release dynamic memory allocated in C?",
+      "options": {
+        "A": "delete()",
+        "B": "free()",
+        "C": "release()",
+        "D": "remove()"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "C"
+    },
+    {
+      "id": "c_003",
+      "question": "What is a pointer in C language?",
+      "options": {
+        "A": "A variable that stores a memory address",
+        "B": "A floating point number",
+        "C": "A function reference tag",
+        "D": "A array index counter"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "C"
+    },
+    {
+      "id": "c_004",
+      "question": "What is the format specifier for printing a signed integer in printf()?",
+      "options": {
+        "A": "%f",
+        "B": "%d",
+        "C": "%s",
+        "D": "%c"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "C"
+    },
+    {
+      "id": "c_005",
+      "question": "What is the size of char data type guaranteed by C standard?",
+      "options": {
+        "A": "1 byte",
+        "B": "2 bytes",
+        "C": "4 bytes",
+        "D": "8 bytes"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "C"
+    },
+    {
+      "id": "c_006",
+      "question": "Which operator accesses structure members when using a structure pointer?",
+      "options": {
+        "A": ".",
+        "B": "->",
+        "C": "*",
+        "D": "&"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "C"
+    },
+    {
+      "id": "c_007",
+      "question": "What value does malloc() return if memory allocation fails?",
+      "options": {
+        "A": "0",
+        "B": "NULL",
+        "C": "-1",
+        "D": "false"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "C"
+    },
+    {
+      "id": "c_008",
+      "question": "What character automatically terminates strings in C?",
+      "options": {
+        "A": "\\n",
+        "B": "\\0",
+        "C": "\\t",
+        "D": "EOF"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "C"
+    },
+    {
+      "id": "c_009",
+      "question": "Which header file contains declarations for malloc() and free()?",
+      "options": {
+        "A": "<stdio.h>",
+        "B": "<stdlib.h>",
+        "C": "<string.h>",
+        "D": "<math.h>"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "C"
+    },
+    {
+      "id": "c_010",
+      "question": "What is a dangling pointer in C?",
+      "options": {
+        "A": "A pointer pointing to deallocated or invalid memory location",
+        "B": "A pointer initialized to NULL",
+        "C": "A pointer to a function",
+        "D": "A constant pointer"
+      },
+      "correct": "A",
+      "difficulty": "medium",
+      "skill": "C"
+    },
+    {
+      "id": "c_011",
+      "question": "Which keyword is used to create type aliases in C?",
+      "options": {
+        "A": "alias",
+        "B": "typedef",
+        "C": "type",
+        "D": "define"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "C"
+    },
+    {
+      "id": "c_012",
+      "question": "What does a static local variable inside a function do in C?",
+      "options": {
+        "A": "Retains its value between function calls across execution",
+        "B": "Makes the function global",
+        "C": "Destroys the variable on return",
+        "D": "Stores value in CPU register"
+      },
+      "correct": "A",
+      "difficulty": "medium",
+      "skill": "C"
+    },
+    {
+      "id": "c_013",
+      "question": "What is the key difference between struct and union in C?",
+      "options": {
+        "A": "Struct members share memory; union members have separate memory",
+        "B": "Union members share the same memory location; struct members have separate memory",
+        "C": "Unions cannot contain pointers",
+        "D": "Structs cannot contain integers"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "C"
+    },
+    {
+      "id": "c_014",
+      "question": "Which operator returns the memory address of a variable in C?",
+      "options": {
+        "A": "*",
+        "B": "&",
+        "C": "->",
+        "D": "sizeof"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "C"
+    },
+    {
+      "id": "c_015",
+      "question": "Which preprocessor directive is used to define constants in C?",
+      "options": {
+        "A": "#include",
+        "B": "#define",
+        "C": "#pragma",
+        "D": "#ifndef"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "C"
+    }
+  ],
+  "Machine Learning": [
+    {
+      "id": "ml_001",
+      "question": "Which algorithm is a supervised ensemble technique based on decision trees?",
+      "options": {
+        "A": "K-Means",
+        "B": "Random Forest",
+        "C": "PCA",
+        "D": "DBSCAN"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Machine Learning"
+    },
+    {
+      "id": "ml_002",
+      "question": "What is overfitting in Machine Learning?",
+      "options": {
+        "A": "Model performs well on training data but poorly on unseen test data",
+        "B": "Model performs poorly on both training and test data",
+        "C": "Model trains too fast",
+        "D": "Model has zero bias and zero variance"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "Machine Learning"
+    },
+    {
+      "id": "ml_003",
+      "question": "What technique prevents overfitting by adding a penalty term to the loss function?",
+      "options": {
+        "A": "Normalization",
+        "B": "Regularization (L1/L2)",
+        "C": "Gradient Boosting",
+        "D": "One-Hot Encoding"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Machine Learning"
+    },
+    {
+      "id": "ml_004",
+      "question": "Which evaluation metric is best suited for highly imbalanced binary classification datasets?",
+      "options": {
+        "A": "Accuracy",
+        "B": "F1-Score / Precision-Recall AUC",
+        "C": "Mean Squared Error",
+        "D": "R-squared"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Machine Learning"
+    },
+    {
+      "id": "ml_005",
+      "question": "Which unsupervised clustering algorithm groups data into K clusters based on distance?",
+      "options": {
+        "A": "Logistic Regression",
+        "B": "K-Means Clustering",
+        "C": "Naive Bayes",
+        "D": "Linear Discriminant Analysis"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Machine Learning"
+    },
+    {
+      "id": "ml_006",
+      "question": "What is the primary purpose of K-Fold Cross-Validation?",
+      "options": {
+        "A": "To increase dataset size",
+        "B": "To evaluate model generalization across multiple data splits",
+        "C": "To normalize continuous features",
+        "D": "To speed up model training"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Machine Learning"
+    },
+    {
+      "id": "ml_007",
+      "question": "What does Gradient Descent optimize in machine learning models?",
+      "options": {
+        "A": "Feature count",
+        "B": "Loss / Cost Function",
+        "C": "Hyperparameter values",
+        "D": "Training speed"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Machine Learning"
+    },
+    {
+      "id": "ml_008",
+      "question": "What is the main characteristic of L1 (Lasso) regularization?",
+      "options": {
+        "A": "Drives feature weights strictly to zero, performing feature selection",
+        "B": "Shrinks weights continuously without zeroing them out",
+        "C": "Multiplies loss by learning rate",
+        "D": "Removes missing data"
+      },
+      "correct": "A",
+      "difficulty": "hard",
+      "skill": "Machine Learning"
+    },
+    {
+      "id": "ml_009",
+      "question": "Which algorithm finds an optimal decision boundary hyperplane with maximum margin?",
+      "options": {
+        "A": "Decision Tree",
+        "B": "Support Vector Machine (SVM)",
+        "C": "K-Nearest Neighbors",
+        "D": "Apriori Algorithm"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Machine Learning"
+    },
+    {
+      "id": "ml_010",
+      "question": "In the Bias-Variance tradeoff, high variance is a symptom of what?",
+      "options": {
+        "A": "Underfitting",
+        "B": "Overfitting",
+        "C": "Optimal fit",
+        "D": "Insufficient training iterations"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Machine Learning"
+    },
+    {
+      "id": "ml_011",
+      "question": "What matrix summarizes True Positives, False Positives, True Negatives, and False Negatives?",
+      "options": {
+        "A": "Covariance Matrix",
+        "B": "Confusion Matrix",
+        "C": "Correlation Matrix",
+        "D": "Hessian Matrix"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Machine Learning"
+    },
+    {
+      "id": "ml_012",
+      "question": "What feature scaling method rescales features to have mean 0 and variance 1?",
+      "options": {
+        "A": "MinMax Scaler",
+        "B": "Standardization (StandardScaler)",
+        "C": "Log transformation",
+        "D": "Binning"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Machine Learning"
+    },
+    {
+      "id": "ml_013",
+      "question": "Which encoding technique converts categorical variables into binary indicator vectors?",
+      "options": {
+        "A": "Label Encoding",
+        "B": "One-Hot Encoding",
+        "C": "Frequency Encoding",
+        "D": "Ordinal Encoding"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Machine Learning"
+    },
+    {
+      "id": "ml_014",
+      "question": "What ensemble method trains sequential weak learners to correct previous errors?",
+      "options": {
+        "A": "Bagging",
+        "B": "Boosting (e.g., XGBoost)",
+        "C": "Stacking",
+        "D": "Voting"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Machine Learning"
+    },
+    {
+      "id": "ml_015",
+      "question": "Which dimensionality reduction technique transforms correlated features into orthogonal components?",
+      "options": {
+        "A": "t-SNE",
+        "B": "Principal Component Analysis (PCA)",
+        "C": "LDA",
+        "D": "UMAP"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Machine Learning"
+    }
+  ],
+  "Artificial Intelligence": [
+    {
+      "id": "ai_001",
+      "question": "What is the primary goal of the Turing Test in AI?",
+      "options": {
+        "A": "To evaluate computer processor speed",
+        "B": "To determine if a machine can exhibit human-like intelligence",
+        "C": "To test sorting algorithms",
+        "D": "To verify database query execution"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Artificial Intelligence"
+    },
+    {
+      "id": "ai_002",
+      "question": "Which graph search algorithm uses heuristic evaluation to find the optimal shortest path?",
+      "options": {
+        "A": "Breadth-First Search",
+        "B": "A* Search Algorithm",
+        "C": "Depth-First Search",
+        "D": "Dijkstra Search"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Artificial Intelligence"
+    },
+    {
+      "id": "ai_003",
+      "question": "What activation function is widely used in deep neural network hidden layers to solve vanishing gradients?",
+      "options": {
+        "A": "Sigmoid",
+        "B": "ReLU (Rectified Linear Unit)",
+        "C": "Step function",
+        "D": "Linear"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Artificial Intelligence"
+    },
+    {
+      "id": "ai_004",
+      "question": "Which architecture forms the core foundation of modern LLMs (e.g. GPT, BERT)?",
+      "options": {
+        "A": "CNN",
+        "B": "Transformer Architecture",
+        "C": "Autoencoder",
+        "D": "SOM"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Artificial Intelligence"
+    },
+    {
+      "id": "ai_005",
+      "question": "What paradigm of AI involves an agent interacting with an environment to maximize cumulative reward?",
+      "options": {
+        "A": "Supervised Learning",
+        "B": "Unsupervised Learning",
+        "C": "Reinforcement Learning",
+        "D": "Rule-based Expert Systems"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "Artificial Intelligence"
+    },
+    {
+      "id": "ai_006",
+      "question": "Which algorithm is used in adversarial game playing (like chess) to compute optimal moves?",
+      "options": {
+        "A": "Minimax with Alpha-Beta Pruning",
+        "B": "Genetic Algorithm",
+        "C": "Gradient Descent",
+        "D": "K-Means"
+      },
+      "correct": "A",
+      "difficulty": "medium",
+      "skill": "Artificial Intelligence"
+    },
+    {
+      "id": "ai_007",
+      "question": "What is Backpropagation in Artificial Neural Networks?",
+      "options": {
+        "A": "Forward pass for prediction",
+        "B": "Calculating loss gradient w.r.t weights using chain rule to update weights",
+        "C": "Data preprocessing step",
+        "D": "Hyperparameter tuning tool"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Artificial Intelligence"
+    },
+    {
+      "id": "ai_008",
+      "question": "Which neural network architecture is specialized for grid data like images and computer vision?",
+      "options": {
+        "A": "Recurrent Neural Network (RNN)",
+        "B": "Convolutional Neural Network (CNN)",
+        "C": "Multilayer Perceptron (MLP)",
+        "D": "Hopfield Network"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Artificial Intelligence"
+    },
+    {
+      "id": "ai_009",
+      "question": "Which architecture is designed for sequential data processing like time-series and speech?",
+      "options": {
+        "A": "CNN",
+        "B": "RNN / LSTM",
+        "C": "GAN",
+        "D": "R-CNN"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Artificial Intelligence"
+    },
+    {
+      "id": "ai_010",
+      "question": "What mechanism allows Transformers to score relationships between any token pair in a sequence?",
+      "options": {
+        "A": "Pooling layer",
+        "B": "Self-Attention Mechanism",
+        "C": "Convolution filter",
+        "D": "Recurrent hidden gate"
+      },
+      "correct": "B",
+      "difficulty": "hard",
+      "skill": "Artificial Intelligence"
+    },
+    {
+      "id": "ai_011",
+      "question": "In expert systems, what component stores human domain knowledge as IF-THEN rules?",
+      "options": {
+        "A": "Inference Engine",
+        "B": "Knowledge Base",
+        "C": "User Interface",
+        "D": "Working Memory"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Artificial Intelligence"
+    },
+    {
+      "id": "ai_012",
+      "question": "What is Transfer Learning in Artificial Intelligence?",
+      "options": {
+        "A": "Transferring data across servers",
+        "B": "Leveraging a pre-trained model's learned weights for a new task",
+        "C": "Converting neural networks to C code",
+        "D": "Re-training from scratch on different hardware"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Artificial Intelligence"
+    },
+    {
+      "id": "ai_013",
+      "question": "What issue happens when weight gradients shrink exponentially during deep network training?",
+      "options": {
+        "A": "Exploding Gradient Problem",
+        "B": "Vanishing Gradient Problem",
+        "C": "Dead Neuron Problem",
+        "D": "Overfitting"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Artificial Intelligence"
+    },
+    {
+      "id": "ai_014",
+      "question": "What deep learning framework model pit a Generator against a Discriminator network?",
+      "options": {
+        "A": "Variational Autoencoder (VAE)",
+        "B": "Generative Adversarial Network (GAN)",
+        "C": "Restricted Boltzmann Machine",
+        "D": "Deep Q-Network"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Artificial Intelligence"
+    },
+    {
+      "id": "ai_015",
+      "question": "What technique reduces model deployment size by converting weights from 32-bit float to 8-bit int?",
+      "options": {
+        "A": "Quantization",
+        "B": "Distillation",
+        "C": "Pruning",
+        "D": "Dropout"
+      },
+      "correct": "A",
+      "difficulty": "hard",
+      "skill": "Artificial Intelligence"
+    }
+  ],
+  "Data Structures and Algorithms": [
+    {
+      "id": "dsa_001",
+      "question": "What is the worst-case time complexity of accessing an element in an array by index?",
+      "options": {
+        "A": "O(n)",
+        "B": "O(1)",
+        "C": "O(log n)",
+        "D": "O(n^2)"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Data Structures and Algorithms"
+    },
+    {
+      "id": "dsa_002",
+      "question": "Which data structure operates on a First-In, First-Out (FIFO) principle?",
+      "options": {
+        "A": "Stack",
+        "B": "Queue",
+        "C": "Tree",
+        "D": "Graph"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Data Structures and Algorithms"
+    },
+    {
+      "id": "dsa_003",
+      "question": "Which data structure operates on a Last-In, First-Out (LIFO) principle?",
+      "options": {
+        "A": "Queue",
+        "B": "Stack",
+        "C": "Array",
+        "D": "Linked List"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Data Structures and Algorithms"
+    },
+    {
+      "id": "dsa_004",
+      "question": "What is the average time complexity of QuickSort algorithm?",
+      "options": {
+        "A": "O(n^2)",
+        "B": "O(n log n)",
+        "C": "O(n)",
+        "D": "O(log n)"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Data Structures and Algorithms"
+    },
+    {
+      "id": "dsa_005",
+      "question": "What is the worst-case time complexity of searching an element in a balanced Binary Search Tree (BST)?",
+      "options": {
+        "A": "O(n)",
+        "B": "O(log n)",
+        "C": "O(1)",
+        "D": "O(n log n)"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Data Structures and Algorithms"
+    },
+    {
+      "id": "dsa_006",
+      "question": "Which binary tree traversal visits nodes in non-decreasing order for a Binary Search Tree?",
+      "options": {
+        "A": "Pre-order Traversal",
+        "B": "In-order Traversal",
+        "C": "Post-order Traversal",
+        "D": "Level-order Traversal"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Data Structures and Algorithms"
+    },
+    {
+      "id": "dsa_007",
+      "question": "Which data structure is primarily used to implement Breadth-First Search (BFS) on a graph?",
+      "options": {
+        "A": "Stack",
+        "B": "Queue",
+        "C": "Priority Queue",
+        "D": "Hash Set"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Data Structures and Algorithms"
+    },
+    {
+      "id": "dsa_008",
+      "question": "Which data structure is used to implement Depth-First Search (DFS) iteratively?",
+      "options": {
+        "A": "Queue",
+        "B": "Stack",
+        "C": "Deque",
+        "D": "Min Heap"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Data Structures and Algorithms"
+    },
+    {
+      "id": "dsa_009",
+      "question": "Which algorithm finds the single-source shortest paths in a graph with non-negative edge weights?",
+      "options": {
+        "A": "Prim's Algorithm",
+        "B": "Dijkstra's Algorithm",
+        "C": "Kruskal's Algorithm",
+        "D": "Bellman-Ford Algorithm"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Data Structures and Algorithms"
+    },
+    {
+      "id": "dsa_010",
+      "question": "What is the average time complexity of insertion and lookup in a Hash Table?",
+      "options": {
+        "A": "O(n)",
+        "B": "O(1)",
+        "C": "O(log n)",
+        "D": "O(n^2)"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Data Structures and Algorithms"
+    },
+    {
+      "id": "dsa_011",
+      "question": "What technique solves optimization problems by storing solutions to subproblems to avoid re-computation?",
+      "options": {
+        "A": "Greedy Choice",
+        "B": "Dynamic Programming",
+        "C": "Backtracking",
+        "D": "Divide and Conquer"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Data Structures and Algorithms"
+    },
+    {
+      "id": "dsa_012",
+      "question": "Which data structure allows insertion and deletion from both ends in O(1) time?",
+      "options": {
+        "A": "Single Linked List",
+        "B": "Deque (Double-ended queue)",
+        "C": "Max Heap",
+        "D": "Binary Search Tree"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Data Structures and Algorithms"
+    },
+    {
+      "id": "dsa_013",
+      "question": "What tree data structure satisfies the property that parent node key is always >= or <= child node keys?",
+      "options": {
+        "A": "AVL Tree",
+        "B": "Heap",
+        "C": "B-Tree",
+        "D": "Trie"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Data Structures and Algorithms"
+    },
+    {
+      "id": "dsa_014",
+      "question": "What minimum spanning tree algorithm builds MST by sorting all edges by weight?",
+      "options": {
+        "A": "Dijkstra's",
+        "B": "Kruskal's Algorithm",
+        "C": "Floyd-Warshall",
+        "D": "Kahn's Algorithm"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Data Structures and Algorithms"
+    },
+    {
+      "id": "dsa_015",
+      "question": "What specialized tree data structure is optimal for fast string prefix searches and autocomplete?",
+      "options": {
+        "A": "Segment Tree",
+        "B": "Trie (Prefix Tree)",
+        "C": "Red-Black Tree",
+        "D": "Fenwick Tree"
+      },
+      "correct": "B",
+      "difficulty": "hard",
+      "skill": "Data Structures and Algorithms"
+    }
+  ],
+  "Node.js": [
+    {
+      "id": "node_001",
+      "question": "Node.js environment is built on top of which JavaScript engine?",
+      "options": {
+        "A": "SpiderMonkey",
+        "B": "V8 Engine",
+        "C": "JavaScriptCore",
+        "D": "Chakra"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Node.js"
+    },
+    {
+      "id": "node_002",
+      "question": "How does Node.js handle high concurrency asynchronous I/O operations?",
+      "options": {
+        "A": "Spawning a new thread per request",
+        "B": "Event Loop and Non-blocking I/O",
+        "C": "Synchronous blocking calls",
+        "D": "Multiprocessing pool"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Node.js"
+    },
+    {
+      "id": "node_003",
+      "question": "Which core Node.js module provides file system operations like readFile and writeFile?",
+      "options": {
+        "A": "path",
+        "B": "fs",
+        "C": "http",
+        "D": "stream"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Node.js"
+    },
+    {
+      "id": "node_004",
+      "question": "Which core Node.js module is used to format and join file system directory paths?",
+      "options": {
+        "A": "fs",
+        "B": "path",
+        "C": "url",
+        "D": "os"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Node.js"
+    },
+    {
+      "id": "node_005",
+      "question": "What default package manager comes bundled with Node.js installation?",
+      "options": {
+        "A": "Yarn",
+        "B": "npm",
+        "C": "pnpm",
+        "D": "bower"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Node.js"
+    },
+    {
+      "id": "node_006",
+      "question": "What file in a Node.js project defines dependencies, project name, and scripts?",
+      "options": {
+        "A": "index.js",
+        "B": "package.json",
+        "C": "node_modules",
+        "D": "config.json"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Node.js"
+    },
+    {
+      "id": "node_007",
+      "question": "Which method in Express.js mounts middleware functions to the application stack?",
+      "options": {
+        "A": "app.get()",
+        "B": "app.use()",
+        "C": "app.set()",
+        "D": "app.listen()"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Node.js"
+    },
+    {
+      "id": "node_008",
+      "question": "What is the standard module system syntax in traditional Node.js (CommonJS)?",
+      "options": {
+        "A": "import / export",
+        "B": "require() / module.exports",
+        "C": "include / package",
+        "D": "using / namespace"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Node.js"
+    },
+    {
+      "id": "node_009",
+      "question": "What global variable in Node.js returns the absolute path of directory containing current executing file?",
+      "options": {
+        "A": "__filename",
+        "B": "__dirname",
+        "C": "process.cwd()",
+        "D": "path.root"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Node.js"
+    },
+    {
+      "id": "node_010",
+      "question": "Which Node.js core class handles raw binary memory allocation outside V8 heap?",
+      "options": {
+        "A": "ArrayBuffer",
+        "B": "Buffer",
+        "C": "Stream",
+        "D": "BinaryBlob"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Node.js"
+    },
+    {
+      "id": "node_011",
+      "question": "Which core module provides event-driven architecture using emitter instances?",
+      "options": {
+        "A": "events",
+        "B": "cluster",
+        "C": "process",
+        "D": "http"
+      },
+      "correct": "A",
+      "difficulty": "medium",
+      "skill": "Node.js"
+    },
+    {
+      "id": "node_012",
+      "question": "What global event listener handles unhandled Promise rejections in Node.js?",
+      "options": {
+        "A": "process.on('uncaughtException')",
+        "B": "process.on('unhandledRejection')",
+        "C": "window.onerror",
+        "D": "console.error"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Node.js"
+    },
+    {
+      "id": "node_013",
+      "question": "In Express.js, what signature defines error-handling middleware?",
+      "options": {
+        "A": "(req, res, next)",
+        "B": "(err, req, res, next)",
+        "C": "(req, res, err)",
+        "D": "(err, next)"
+      },
+      "correct": "B",
+      "difficulty": "hard",
+      "skill": "Node.js"
+    },
+    {
+      "id": "node_014",
+      "question": "Which Node.js module allows creating worker threads for CPU-intensive parallel tasks?",
+      "options": {
+        "A": "child_process",
+        "B": "worker_threads",
+        "C": "cluster",
+        "D": "async_hooks"
+      },
+      "correct": "B",
+      "difficulty": "hard",
+      "skill": "Node.js"
+    },
+    {
+      "id": "node_015",
+      "question": "What stream type in Node.js allows both reading and writing data?",
+      "options": {
+        "A": "Readable",
+        "B": "Writable",
+        "C": "Duplex / Transform",
+        "D": "PassThrough"
+      },
+      "correct": "C",
+      "difficulty": "medium",
+      "skill": "Node.js"
+    }
+  ],
+  "Git": [
+    {
+      "id": "git_001",
+      "question": "Which command initializes a new Git repository in current folder?",
+      "options": {
+        "A": "git start",
+        "B": "git init",
+        "C": "git create",
+        "D": "git new"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Git"
+    },
+    {
+      "id": "git_002",
+      "question": "Which command stages modified files for the next commit in Git?",
+      "options": {
+        "A": "git stage",
+        "B": "git add .",
+        "C": "git commit",
+        "D": "git push"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Git"
+    },
+    {
+      "id": "git_003",
+      "question": "Which command creates a commit with a specified message?",
+      "options": {
+        "A": "git commit -m \"message\"",
+        "B": "git save \"message\"",
+        "C": "git push -m \"message\"",
+        "D": "git record \"message\""
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "Git"
+    },
+    {
+      "id": "git_004",
+      "question": "Which command displays untracked and modified files in the working directory?",
+      "options": {
+        "A": "git log",
+        "B": "git status",
+        "C": "git diff",
+        "D": "git check"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Git"
+    },
+    {
+      "id": "git_005",
+      "question": "Which command creates and immediately switches to a new branch named 'feature'?",
+      "options": {
+        "A": "git branch feature",
+        "B": "git checkout -b feature",
+        "C": "git switch feature",
+        "D": "git merge feature"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Git"
+    },
+    {
+      "id": "git_006",
+      "question": "Which command integrates commits from a target branch into current branch?",
+      "options": {
+        "A": "git join",
+        "B": "git merge",
+        "C": "git combine",
+        "D": "git attach"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Git"
+    },
+    {
+      "id": "git_007",
+      "question": "Which command fetches remote changes and merges them into current branch?",
+      "options": {
+        "A": "git fetch",
+        "B": "git pull",
+        "C": "git sync",
+        "D": "git download"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Git"
+    },
+    {
+      "id": "git_008",
+      "question": "Which command sends local commits to the remote repository branch?",
+      "options": {
+        "A": "git push",
+        "B": "git upload",
+        "C": "git send",
+        "D": "git publish"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "Git"
+    },
+    {
+      "id": "git_009",
+      "question": "What command temporarily stashes uncommitted changes to clean working copy?",
+      "options": {
+        "A": "git store",
+        "B": "git stash",
+        "C": "git hold",
+        "D": "git hide"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Git"
+    },
+    {
+      "id": "git_010",
+      "question": "Which command displays commit history log with commit hashes and authors?",
+      "options": {
+        "A": "git log",
+        "B": "git history",
+        "C": "git list",
+        "D": "git commits"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "Git"
+    },
+    {
+      "id": "git_011",
+      "question": "What causes a merge conflict in Git?",
+      "options": {
+        "A": "When two developers commit on different days",
+        "B": "When conflicting changes occur on the same lines of a file across branches",
+        "C": "When pushing to an empty repository",
+        "D": "When renaming a branch"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Git"
+    },
+    {
+      "id": "git_012",
+      "question": "Which command selectively applies a single existing commit from another branch to current branch?",
+      "options": {
+        "A": "git rebase",
+        "B": "git cherry-pick <commit-hash>",
+        "C": "git apply",
+        "D": "git copy"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Git"
+    },
+    {
+      "id": "git_013",
+      "question": "What is the purpose of `.gitignore` file?",
+      "options": {
+        "A": "To list deleted branches",
+        "B": "To specify intentionally untracked files that Git should ignore",
+        "C": "To store commit passwords",
+        "D": "To configure Git remote URLs"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Git"
+    },
+    {
+      "id": "git_014",
+      "question": "What is the primary difference between `git merge` and `git rebase`?",
+      "options": {
+        "A": "Rebase creates a merge commit; merge rewrites history linearly",
+        "B": "Merge creates a merge commit preserving history; rebase reapplies commits linearly on target branch",
+        "C": "Rebase works only on remote branches",
+        "D": "Merge deletes the source branch"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Git"
+    },
+    {
+      "id": "git_015",
+      "question": "Which command resets the staging area to match the latest commit without changing working directory?",
+      "options": {
+        "A": "git reset HEAD",
+        "B": "git clean",
+        "C": "git revert",
+        "D": "git checkout -- ."
+      },
+      "correct": "A",
+      "difficulty": "medium",
+      "skill": "Git"
+    }
+  ],
+  "Docker": [
+    {
+      "id": "docker_001",
+      "question": "What is a Dockerfile?",
+      "options": {
+        "A": "A text script containing instructions to build a Docker container image",
+        "B": "A compiled binary file",
+        "C": "A database configuration file",
+        "D": "A log file created by container"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "Docker"
+    },
+    {
+      "id": "docker_002",
+      "question": "Which command builds a Docker image from a Dockerfile in current directory?",
+      "options": {
+        "A": "docker create .",
+        "B": "docker build -t myapp .",
+        "C": "docker run .",
+        "D": "docker make ."
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Docker"
+    },
+    {
+      "id": "docker_003",
+      "question": "Which command starts a new container from a specified Docker image?",
+      "options": {
+        "A": "docker start",
+        "B": "docker run",
+        "C": "docker execute",
+        "D": "docker launch"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Docker"
+    },
+    {
+      "id": "docker_004",
+      "question": "Which command lists all currently running Docker containers?",
+      "options": {
+        "A": "docker list",
+        "B": "docker ps",
+        "C": "docker containers",
+        "D": "docker show"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Docker"
+    },
+    {
+      "id": "docker_005",
+      "question": "What is the difference between a Docker Image and a Docker Container?",
+      "options": {
+        "A": "An image is a read-only template; a container is a running instance of an image",
+        "B": "A container is read-only; an image is runnable",
+        "C": "They are identical terms",
+        "D": "Images require virtual machines"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "Docker"
+    },
+    {
+      "id": "docker_006",
+      "question": "Which tool defines and manages multi-container Docker applications using a YAML file?",
+      "options": {
+        "A": "Docker Swarm",
+        "B": "Docker Compose",
+        "C": "Kubernetes",
+        "D": "Docker Hub"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Docker"
+    },
+    {
+      "id": "docker_007",
+      "question": "Which Dockerfile instruction sets the parent base image?",
+      "options": {
+        "A": "BASE",
+        "B": "FROM",
+        "C": "PARENT",
+        "D": "IMAGE"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Docker"
+    },
+    {
+      "id": "docker_008",
+      "question": "Which Dockerfile instruction sets the default command executed when container launches?",
+      "options": {
+        "A": "RUN",
+        "B": "CMD",
+        "C": "ENTRY",
+        "D": "EXEC"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Docker"
+    },
+    {
+      "id": "docker_009",
+      "question": "Which command stops a running container gracefully?",
+      "options": {
+        "A": "docker kill",
+        "B": "docker stop <container_id>",
+        "C": "docker term",
+        "D": "docker exit"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Docker"
+    },
+    {
+      "id": "docker_010",
+      "question": "What repository service is widely used to host and pull public Docker images?",
+      "options": {
+        "A": "Docker Hub",
+        "B": "GitHub Gist",
+        "C": "npm registry",
+        "D": "PyPI"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "Docker"
+    },
+    {
+      "id": "docker_011",
+      "question": "What Docker mechanism is recommended for persisting container data on the host machine?",
+      "options": {
+        "A": "Docker Volumes",
+        "B": "Temporary RAM",
+        "C": "Image Cache",
+        "D": "Layer Storage"
+      },
+      "correct": "A",
+      "difficulty": "medium",
+      "skill": "Docker"
+    },
+    {
+      "id": "docker_012",
+      "question": "Which flag binds host port 8080 to container port 80 in `docker run`?",
+      "options": {
+        "A": "-p 8080:80",
+        "B": "-port 8080->80",
+        "C": "-b 8080:80",
+        "D": "--expose 8080"
+      },
+      "correct": "A",
+      "difficulty": "medium",
+      "skill": "Docker"
+    },
+    {
+      "id": "docker_013",
+      "question": "Which command runs an interactive terminal shell inside an already running container?",
+      "options": {
+        "A": "docker exec -it <id> bash",
+        "B": "docker attach <id>",
+        "C": "docker shell <id>",
+        "D": "docker enter <id>"
+      },
+      "correct": "A",
+      "difficulty": "medium",
+      "skill": "Docker"
+    },
+    {
+      "id": "docker_014",
+      "question": "What is the difference between `RUN` and `CMD` in a Dockerfile?",
+      "options": {
+        "A": "RUN executes during image build phase; CMD specifies default execution command at container runtime",
+        "B": "CMD builds the image; RUN starts container",
+        "C": "They perform identical functions",
+        "D": "RUN is for environment variables"
+      },
+      "correct": "A",
+      "difficulty": "medium",
+      "skill": "Docker"
+    },
+    {
+      "id": "docker_015",
+      "question": "Which instruction copies new files from host path to container filesystem during image build?",
+      "options": {
+        "A": "ADD / COPY",
+        "B": "IMPORT",
+        "C": "TRANSFER",
+        "D": "PULL"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "Docker"
+    }
+  ],
+  "HTML": [
+    {
+      "id": "html_001",
+      "question": "What does HTML stand for?",
+      "options": {
+        "A": "Hyper Text Markup Language",
+        "B": "Home Tool Markup Language",
+        "C": "Hyperlinks and Text Markup Language",
+        "D": "Hyper Text Machine Language"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "HTML"
+    },
+    {
+      "id": "html_002",
+      "question": "Who is making the Web standards?",
+      "options": {
+        "A": "Mozilla",
+        "B": "Microsoft",
+        "C": "The World Wide Web Consortium",
+        "D": "Google"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "HTML"
+    },
+    {
+      "id": "html_003",
+      "question": "Choose the correct HTML element for the largest heading:",
+      "options": {
+        "A": "<heading>",
+        "B": "<h1>",
+        "C": "<head>",
+        "D": "<h6>"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "HTML"
+    },
+    {
+      "id": "html_004",
+      "question": "What is the correct HTML element for inserting a line break?",
+      "options": {
+        "A": "<break>",
+        "B": "<lb>",
+        "C": "<br>",
+        "D": "<b>"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "HTML"
+    },
+    {
+      "id": "html_005",
+      "question": "Which character is used to indicate an end tag?",
+      "options": {
+        "A": "^",
+        "B": "<",
+        "C": "/",
+        "D": "*"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "HTML"
+    },
+    {
+      "id": "html_006",
+      "question": "Which attribute is used to provide an alternative text for an image?",
+      "options": {
+        "A": "src",
+        "B": "alt",
+        "C": "title",
+        "D": "description"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "HTML"
+    },
+    {
+      "id": "html_007",
+      "question": "Which HTML element is used to define an unordered list?",
+      "options": {
+        "A": "<ol>",
+        "B": "<ul>",
+        "C": "<list>",
+        "D": "<dl>"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "HTML"
+    },
+    {
+      "id": "html_008",
+      "question": "Which attribute is used to open a hyperlink in a new tab?",
+      "options": {
+        "A": "target=\"_blank\"",
+        "B": "target=\"_new\"",
+        "C": "open=\"new\"",
+        "D": "window=\"blank\""
+      },
+      "correct": "A",
+      "difficulty": "medium",
+      "skill": "HTML"
+    },
+    {
+      "id": "html_009",
+      "question": "Which HTML5 element is used to specify a navigation section?",
+      "options": {
+        "A": "<nav>",
+        "B": "<navigate>",
+        "C": "<navigation>",
+        "D": "<menu>"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "HTML"
+    },
+    {
+      "id": "html_010",
+      "question": "Which HTML input type is used for selecting a date?",
+      "options": {
+        "A": "type=\"calendar\"",
+        "B": "type=\"date\"",
+        "C": "type=\"datetime\"",
+        "D": "type=\"day\""
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "HTML"
+    },
+    {
+      "id": "html_011",
+      "question": "Which element defines important text in HTML?",
+      "options": {
+        "A": "<b>",
+        "B": "<strong>",
+        "C": "<i>",
+        "D": "<important>"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "HTML"
+    },
+    {
+      "id": "html_012",
+      "question": "What is the purpose of the <meta name=\"viewport\"> tag?",
+      "options": {
+        "A": "To optimize responsive page layout on mobile screens",
+        "B": "To set background color",
+        "C": "To load JavaScript",
+        "D": "To store meta keywords for SEO only"
+      },
+      "correct": "A",
+      "difficulty": "medium",
+      "skill": "HTML"
+    },
+    {
+      "id": "html_013",
+      "question": "Which HTML element contains meta information about the document?",
+      "options": {
+        "A": "<body>",
+        "B": "<head>",
+        "C": "<meta>",
+        "D": "<html>"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "HTML"
+    },
+    {
+      "id": "html_014",
+      "question": "Which HTML element is used to specify a footer for a document or section?",
+      "options": {
+        "A": "<bottom>",
+        "B": "<footer>",
+        "C": "<foot>",
+        "D": "<section-footer>"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "HTML"
+    },
+    {
+      "id": "html_015",
+      "question": "Which HTML tag is used to create a table cell in a row?",
+      "options": {
+        "A": "<td>",
+        "B": "<th>",
+        "C": "<trcell>",
+        "D": "<table-data>"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "HTML"
+    }
+  ],
+  "CSS": [
+    {
+      "id": "css_001",
+      "question": "What does CSS stand for?",
+      "options": {
+        "A": "Colorful Style Sheets",
+        "B": "Computer Style Sheets",
+        "C": "Cascading Style Sheets",
+        "D": "Creative Style Sheets"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "CSS"
+    },
+    {
+      "id": "css_002",
+      "question": "Where in an HTML document is the correct place to refer to an external style sheet?",
+      "options": {
+        "A": "In the <head> section",
+        "B": "In the <body> section",
+        "C": "At the end of the document",
+        "D": "In a <script> section"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "CSS"
+    },
+    {
+      "id": "css_003",
+      "question": "Which HTML tag is used to define an internal style sheet?",
+      "options": {
+        "A": "<css>",
+        "B": "<style>",
+        "C": "<script>",
+        "D": "<design>"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "CSS"
+    },
+    {
+      "id": "css_004",
+      "question": "Which property is used to change the background color?",
+      "options": {
+        "A": "bgcolor",
+        "B": "background-color",
+        "C": "color",
+        "D": "bg-color"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "CSS"
+    },
+    {
+      "id": "css_005",
+      "question": "Which CSS property is used to change the text color of an element?",
+      "options": {
+        "A": "fgcolor",
+        "B": "text-color",
+        "C": "color",
+        "D": "font-color"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "CSS"
+    },
+    {
+      "id": "css_006",
+      "question": "Which property controls the space between the element border and content?",
+      "options": {
+        "A": "margin",
+        "B": "padding",
+        "C": "spacing",
+        "D": "border-width"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "CSS"
+    },
+    {
+      "id": "css_007",
+      "question": "Which property controls the space outside the element border?",
+      "options": {
+        "A": "padding",
+        "B": "margin",
+        "C": "outline",
+        "D": "border-spacing"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "CSS"
+    },
+    {
+      "id": "css_008",
+      "question": "How do you select an element with id 'header' in CSS?",
+      "options": {
+        "A": ".header",
+        "B": "#header",
+        "C": "*header",
+        "D": "header"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "CSS"
+    },
+    {
+      "id": "css_009",
+      "question": "Which display value creates a flexible container in CSS?",
+      "options": {
+        "A": "display: block",
+        "B": "display: flex",
+        "C": "display: inline",
+        "D": "display: grid-box"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "CSS"
+    },
+    {
+      "id": "css_010",
+      "question": "What is the box-sizing: border-box property used for?",
+      "options": {
+        "A": "Includes padding and border in the element total width and height",
+        "B": "Adds shadow to borders",
+        "C": "Removes borders",
+        "D": "Hides elements"
+      },
+      "correct": "A",
+      "difficulty": "medium",
+      "skill": "CSS"
+    },
+    {
+      "id": "css_011",
+      "question": "Which CSS position value positions an element relative to the viewport?",
+      "options": {
+        "A": "position: relative",
+        "B": "position: absolute",
+        "C": "position: fixed",
+        "D": "position: static"
+      },
+      "correct": "C",
+      "difficulty": "medium",
+      "skill": "CSS"
+    },
+    {
+      "id": "css_012",
+      "question": "Which media query rule is used to target screens smaller than 768px?",
+      "options": {
+        "A": "@media (max-width: 768px)",
+        "B": "@media (min-width: 768px)",
+        "C": "@device (max: 768px)",
+        "D": "@screen-small"
+      },
+      "correct": "A",
+      "difficulty": "medium",
+      "skill": "CSS"
+    },
+    {
+      "id": "css_013",
+      "question": "Which property specifies the z-order of an element?",
+      "options": {
+        "A": "order",
+        "B": "z-index",
+        "C": "depth",
+        "D": "layer"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "CSS"
+    },
+    {
+      "id": "css_014",
+      "question": "What is the default value of the position property in CSS?",
+      "options": {
+        "A": "relative",
+        "B": "static",
+        "C": "absolute",
+        "D": "fixed"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "CSS"
+    },
+    {
+      "id": "css_015",
+      "question": "Which property is used to create smooth transition animations in CSS?",
+      "options": {
+        "A": "transform",
+        "B": "animation",
+        "C": "transition",
+        "D": "keyframe"
+      },
+      "correct": "C",
+      "difficulty": "medium",
+      "skill": "CSS"
+    }
+  ],
+  "Data Analyst": [
+    {
+      "id": "da_001",
+      "question": "Which of the following is a core component of Data Analysis?",
+      "options": {
+        "A": "Web Design",
+        "B": "Data Cleaning",
+        "C": "Server Hosting",
+        "D": "Network Routing"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Data Analyst"
+    },
+    {
+      "id": "da_002",
+      "question": "What is the primary purpose of a Pivot Table in Excel?",
+      "options": {
+        "A": "To format text",
+        "B": "To write code",
+        "C": "To summarize and analyze data",
+        "D": "To connect to databases"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "Data Analyst"
+    },
+    {
+      "id": "da_003",
+      "question": "Which visualization is best for showing a trend over continuous time?",
+      "options": {
+        "A": "Pie Chart",
+        "B": "Scatter Plot",
+        "C": "Line Chart",
+        "D": "Bar Chart"
+      },
+      "correct": "C",
+      "difficulty": "medium",
+      "skill": "Data Analyst"
+    },
+    {
+      "id": "da_004",
+      "question": "What does ETL stand for in Data Analytics?",
+      "options": {
+        "A": "Extract, Transfer, Load",
+        "B": "Extract, Transform, Load",
+        "C": "Execute, Transform, List",
+        "D": "Evaluate, Test, Log"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Data Analyst"
+    },
+    {
+      "id": "da_005",
+      "question": "Which of the following is NOT typically used for data analysis?",
+      "options": {
+        "A": "Python",
+        "B": "R",
+        "C": "Tableau",
+        "D": "CSS"
+      },
+      "correct": "D",
+      "difficulty": "easy",
+      "skill": "Data Analyst"
+    },
+    {
+      "id": "da_006",
+      "question": "What measure of central tendency is most affected by extreme outliers?",
+      "options": {
+        "A": "Median",
+        "B": "Mode",
+        "C": "Mean",
+        "D": "Quartile"
+      },
+      "correct": "C",
+      "difficulty": "medium",
+      "skill": "Data Analyst"
+    },
+    {
+      "id": "da_007",
+      "question": "What type of distribution has a long tail extending towards higher values?",
+      "options": {
+        "A": "Symmetric",
+        "B": "Positively (Right) Skewed",
+        "C": "Negatively (Left) Skewed",
+        "D": "Uniform"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Data Analyst"
+    },
+    {
+      "id": "da_008",
+      "question": "Which Python library is primarily used for data manipulation and tabular data analysis?",
+      "options": {
+        "A": "Pandas",
+        "B": "Flask",
+        "C": "PyGame",
+        "D": "Django"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "Data Analyst"
+    },
+    {
+      "id": "da_009",
+      "question": "What is a NULL value in data analytics?",
+      "options": {
+        "A": "Zero",
+        "B": "Empty string",
+        "C": "Missing or unknown value",
+        "D": "False"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "Data Analyst"
+    },
+    {
+      "id": "da_010",
+      "question": "Which function in Excel is used to look up values in a table vertically?",
+      "options": {
+        "A": "HLOOKUP",
+        "B": "VLOOKUP",
+        "C": "MATCH",
+        "D": "INDEX"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Data Analyst"
+    },
+    {
+      "id": "da_011",
+      "question": "Which chart type displays frequency distribution of continuous numerical data?",
+      "options": {
+        "A": "Bar Chart",
+        "B": "Histogram",
+        "C": "Pie Chart",
+        "D": "Donut Chart"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "Data Analyst"
+    },
+    {
+      "id": "da_012",
+      "question": "What does SQL COALESCE() function return?",
+      "options": {
+        "A": "Sum of arguments",
+        "B": "First non-null value in the argument list",
+        "C": "Count of distinct items",
+        "D": "Average value"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Data Analyst"
+    },
+    {
+      "id": "da_013",
+      "question": "What measure of variability is calculated as the square root of variance?",
+      "options": {
+        "A": "Interquartile Range",
+        "B": "Standard Deviation",
+        "C": "Range",
+        "D": "Mode"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Data Analyst"
+    },
+    {
+      "id": "da_014",
+      "question": "What statistic measures linear relationship strength between two variables ranging from -1 to +1?",
+      "options": {
+        "A": "Z-score",
+        "B": "Pearson Correlation Coefficient",
+        "C": "P-value",
+        "D": "Chi-Square"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "Data Analyst"
+    },
+    {
+      "id": "da_015",
+      "question": "Which Python library builds on Matplotlib to provide high-level statistical graphics?",
+      "options": {
+        "A": "Seaborn",
+        "B": "NumPy",
+        "C": "SciPy",
+        "D": "SymPy"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "Data Analyst"
+    }
+  ],
+  "General": [
+    {
+      "id": "gen_001",
+      "question": "What is the time complexity of binary search?",
+      "options": {
+        "A": "O(n)",
+        "B": "O(1)",
+        "C": "O(log n)",
+        "D": "O(n^2)"
+      },
+      "correct": "C",
+      "difficulty": "medium",
+      "skill": "General"
+    },
+    {
+      "id": "gen_002",
+      "question": "Which data structure uses LIFO?",
+      "options": {
+        "A": "Queue",
+        "B": "Array",
+        "C": "Stack",
+        "D": "Tree"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "General"
+    },
+    {
+      "id": "gen_003",
+      "question": "What does HTTP stand for?",
+      "options": {
+        "A": "Hyper Text Transfer Protocol",
+        "B": "Hyperlinks Text Transfer Protocol",
+        "C": "Hyper Text Transmission Protocol",
+        "D": "Hyper Text Tool Protocol"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "General"
+    },
+    {
+      "id": "gen_004",
+      "question": "What data structure uses FIFO (First In First Out)?",
+      "options": {
+        "A": "Stack",
+        "B": "Queue",
+        "C": "Graph",
+        "D": "Hash Table"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "General"
+    },
+    {
+      "id": "gen_005",
+      "question": "What is the worst-case time complexity of QuickSort?",
+      "options": {
+        "A": "O(n log n)",
+        "B": "O(n)",
+        "C": "O(n^2)",
+        "D": "O(1)"
+      },
+      "correct": "C",
+      "difficulty": "hard",
+      "skill": "General"
+    },
+    {
+      "id": "gen_006",
+      "question": "Which protocol is used for secure encrypted Web communications?",
+      "options": {
+        "A": "HTTP",
+        "B": "FTP",
+        "C": "HTTPS",
+        "D": "SMTP"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "General"
+    },
+    {
+      "id": "gen_007",
+      "question": "Which port number is commonly used by default for HTTP traffic?",
+      "options": {
+        "A": "443",
+        "B": "21",
+        "C": "80",
+        "D": "22"
+      },
+      "correct": "C",
+      "difficulty": "easy",
+      "skill": "General"
+    },
+    {
+      "id": "gen_008",
+      "question": "What does API stand for in software engineering?",
+      "options": {
+        "A": "Application Programming Interface",
+        "B": "Applied Protocol Integration",
+        "C": "Automated Program Instruction",
+        "D": "Application Performance Index"
+      },
+      "correct": "A",
+      "difficulty": "easy",
+      "skill": "General"
+    },
+    {
+      "id": "gen_009",
+      "question": "What is the primary role of an Operating System Kernel?",
+      "options": {
+        "A": "Managing hardware resources, CPU scheduling, and memory",
+        "B": "Rendering HTML graphics",
+        "C": "Compiling Java code",
+        "D": "Connecting to remote databases"
+      },
+      "correct": "A",
+      "difficulty": "medium",
+      "skill": "General"
+    },
+    {
+      "id": "gen_010",
+      "question": "Which IP address represents the IPv4 local loopback address?",
+      "options": {
+        "A": "192.168.1.1",
+        "B": "127.0.0.1",
+        "C": "10.0.0.1",
+        "D": "0.0.0.0"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "General"
+    },
+    {
+      "id": "gen_011",
+      "question": "What is a Web API Endpoint?",
+      "options": {
+        "A": "A client browser extension",
+        "B": "A specific URL where a service accepts API requests",
+        "C": "A database index",
+        "D": "A hardware network switch"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "General"
+    },
+    {
+      "id": "gen_012",
+      "question": "What does HTTP status code 404 signify?",
+      "options": {
+        "A": "Internal Server Error",
+        "B": "Not Found",
+        "C": "Unauthorized",
+        "D": "Bad Request"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "General"
+    },
+    {
+      "id": "gen_013",
+      "question": "What does HTTP status code 200 signify?",
+      "options": {
+        "A": "Created",
+        "B": "OK / Success",
+        "C": "Accepted",
+        "D": "No Content"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "General"
+    },
+    {
+      "id": "gen_014",
+      "question": "What does HTTP status code 500 signify?",
+      "options": {
+        "A": "Forbidden",
+        "B": "Internal Server Error",
+        "C": "Gateway Timeout",
+        "D": "Bad Gateway"
+      },
+      "correct": "B",
+      "difficulty": "easy",
+      "skill": "General"
+    },
+    {
+      "id": "gen_015",
+      "question": "What type of cryptography uses asymmetric public and private key pairs?",
+      "options": {
+        "A": "Symmetric Encryption",
+        "B": "Public Key Cryptography (Asymmetric)",
+        "C": "Hashing",
+        "D": "Caesar Cipher"
+      },
+      "correct": "B",
+      "difficulty": "medium",
+      "skill": "General"
+    }
+  ]
+}
