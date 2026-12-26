@@ -1,0 +1,29 @@
+{
+  "experiment_name": "CareerBridge Resume Skill Extraction Evaluation",
+  "model_name": "Deterministic Skill Catalog + Optional Gemini Skill Verifier",
+  "model_version": "resumeExtractionService.js (102-skill catalog + PII/ambiguity filters)",
+  "model_origin": "Rule-Based Pipeline + Optional Pretrained Gemini Verification",
+  "dataset_name": "CareerBridge_Resume_OCR_and_Skill_Extraction_Template",
+  "dataset_source": "Awaiting real manually annotated resumes",
+  "number_of_evaluated_samples": 0,
+  "evaluation_date": "2026-12-22T15:13:44Z",
+  "status": "NOT EVALUATED",
+  "metrics": {
+    "skill_extraction_precision": "NOT EVALUATED",
+    "skill_extraction_recall": "NOT EVALUATED",
+    "skill_extraction_f1_score": "NOT EVALUATED",
+    "pii_leakage_count": "NOT EVALUATED",
+    "unsupported_skill_rate": "NOT EVALUATED"
+  },
+  "configuration_and_thresholds": {
+    "service_verified_loadable": true,
+    "pii_filter_active": true,
+    "ambiguity_guard_active": true
+  },
+  "limitations": [
+    "No real multi-resume dataset with manually verified ground-truth skill sets is present.",
+    "Metrics remain NOT EVALUATED until real annotated resumes are provided in datasets/resume_extraction/files/ and annotations/resume_ground_truth.json."
+  ],
+  "generated_visualizations": [],
+  "notes": ""
+}

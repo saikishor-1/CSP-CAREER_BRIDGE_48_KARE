@@ -1,0 +1,30 @@
+{
+  "experiment_name": "CareerBridge Tesseract OCR & PDF Extraction Evaluation",
+  "model_name": "Tesseract OCR (tesseract.js ^7.0.0 + eng.traineddata) & pdfjs-dist",
+  "model_version": "tesseract.js ^7.0.0 / pdfjs-dist ^6.5.438 (pretrained LSTM)",
+  "model_origin": "Pretrained & Integrated (NOT custom-trained)",
+  "dataset_name": "CareerBridge_Resume_OCR_and_Skill_Extraction_Template",
+  "dataset_source": "Awaiting real manually transcribed PDF/scanned resumes",
+  "number_of_evaluated_samples": 0,
+  "evaluation_date": "2026-12-22T15:13:42Z",
+  "status": "NOT EVALUATED",
+  "metrics": {
+    "character_error_rate_cer": "NOT EVALUATED",
+    "word_error_rate_wer": "NOT EVALUATED",
+    "ocr_fallback_rate": "NOT EVALUATED"
+  },
+  "configuration_and_thresholds": {
+    "min_page_alnum_chars": 35,
+    "min_page_words": 5,
+    "max_pdf_pages": 20,
+    "render_scale": 2.5,
+    "service_verified_loadable": true
+  },
+  "limitations": [
+    "No multi-resume ground-truth transcription corpus is present in annotations/resume_ground_truth.json.",
+    "Existing functional test verify_resume_ocr_and_skills.test.js checks 1 real scanned PDF + synthetic PDFs for skill presence only, not CER/WER.",
+    "Metrics remain NOT EVALUATED until real annotated resumes are placed in datasets/resume_extraction/files/."
+  ],
+  "generated_visualizations": [],
+  "notes": ""
+}

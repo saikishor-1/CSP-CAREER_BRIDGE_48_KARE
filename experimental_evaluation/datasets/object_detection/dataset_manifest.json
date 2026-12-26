@@ -1,0 +1,21 @@
+{
+  "dataset_name": "CareerBridge_Proctoring_Object_Detection_Val_Template",
+  "status": "NOT_POPULATED_AWAITING_REAL_LABELLED_IMAGES",
+  "dataset_source": "Requires genuine webcam/proctoring frames manually captured and annotated with bounding boxes (no synthetic/auto-predicted ground truth).",
+  "number_of_samples": 0,
+  "required_categories": [
+    {"coco_id": 67, "name": "cell phone", "careerbridge_violation": "MOBILE_PHONE", "deployed_threshold": 0.20},
+    {"coco_id": 63, "name": "laptop", "careerbridge_violation": "SUSPICIOUS_OBJECT", "deployed_threshold": 0.45},
+    {"coco_id": 73, "name": "book", "careerbridge_violation": "SUSPICIOUS_OBJECT", "deployed_threshold": 0.45},
+    {"coco_id": 65, "name": "remote", "careerbridge_violation": "SUSPICIOUS_OBJECT", "deployed_threshold": 0.45},
+    {"coco_id": -1, "name": "negative_no_prohibited_object", "careerbridge_violation": "NONE", "deployed_threshold": null}
+  ],
+  "required_environmental_splits": [
+    "partially_visible_and_occluded",
+    "low_light",
+    "bright_backlit",
+    "varied_desk_backgrounds"
+  ],
+  "train_val_test_separation": "YOLOv8n is a frozen pretrained COCO checkpoint (no CareerBridge training split); 100% of annotated frames serve as an independent held-out evaluation set.",
+  "annotation_format": "COCO-style JSON in annotations/object_detection_ground_truth.json with [x_min, y_min, width, height] pixel bboxes."
+}

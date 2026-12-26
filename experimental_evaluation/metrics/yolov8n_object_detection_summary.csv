@@ -1,0 +1,10 @@
+metric,value
+Status,NOT EVALUATED
+Evaluated Samples,0
+Precision,NOT EVALUATED
+Recall,NOT EVALUATED
+F1-score,NOT EVALUATED
+mAP@50,NOT EVALUATED
+mAP@50-95,NOT EVALUATED
+False Positive Rate,NOT EVALUATED
+False Negative Rate,NOT EVALUATED

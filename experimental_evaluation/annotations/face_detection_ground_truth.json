@@ -1,0 +1,6 @@
+{
+  "schema_version": "1.0",
+  "description": "Ground-truth annotation template for MediaPipe BlazeFace & camera obstruction evaluation. Populate 'samples' with real manually labelled frames in datasets/face_detection/images/.",
+  "valid_labels": ["single_face", "no_face", "multiple_faces", "partially_covered"],
+  "samples": []
+}

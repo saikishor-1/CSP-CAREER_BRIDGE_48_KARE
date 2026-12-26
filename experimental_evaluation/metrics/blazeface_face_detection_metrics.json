@@ -1,0 +1,39 @@
+{
+  "experiment_name": "CareerBridge MediaPipe BlazeFace & Obstruction Heuristic Evaluation",
+  "model_name": "MediaPipe BlazeFace Short-Range (blaze_face_short_range.tflite) + Luminance Heuristic",
+  "model_version": "mediapipe 0.10.35 (pretrained, un-finetuned)",
+  "model_origin": "Pretrained & Integrated (NOT custom-trained; NOT identity recognition)",
+  "dataset_name": "CareerBridge_Proctoring_Face_Detection_Val_Template",
+  "dataset_source": "Awaiting real manually labelled webcam face-monitoring frames",
+  "number_of_evaluated_samples": 0,
+  "evaluation_date": "2026-12-22T15:13:00Z",
+  "status": "NOT EVALUATED",
+  "metrics": {
+    "face_detection": {
+      "accuracy": "NOT EVALUATED",
+      "precision": "NOT EVALUATED",
+      "recall": "NOT EVALUATED",
+      "f1_score": "NOT EVALUATED",
+      "false_positive_rate": "NOT EVALUATED",
+      "false_negative_rate": "NOT EVALUATED",
+      "confusion_matrix": "NOT EVALUATED"
+    },
+    "occlusion_and_obstruction_heuristics": {
+      "covered_face_rejection_rate": "NOT EVALUATED",
+      "camera_obstruction_accuracy": "NOT EVALUATED",
+      "camera_obstruction_fpr": "NOT EVALUATED"
+    }
+  },
+  "configuration_and_thresholds": {
+    "tflite_path": "E:\\online exam\\experimental_evaluation\\models\\blaze_face_short_range.tflite",
+    "min_detection_confidence": 0.6,
+    "min_valid_face_score_for_occlusion_filter": 0.72,
+    "brightness_obstruction_threshold": 18.0
+  },
+  "limitations": [
+    "No genuine manually labelled face-proctoring dataset (single, none, multiple, covered, low-light, varied head pose) exists in the repository.",
+    "Metrics remain NOT EVALUATED until real labelled frames are placed in datasets/face_detection/images/ and annotations/face_detection_ground_truth.json."
+  ],
+  "generated_visualizations": [],
+  "notes": "Verified MediaPipe BlazeFace TFLite detector loads cleanly in Python; face detection does not perform identity recognition."
+}

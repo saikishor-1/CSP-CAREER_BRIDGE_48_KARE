@@ -1,0 +1,5 @@
+{
+  "schema_version": "1.0",
+  "description": "Ground-truth annotation schema for Tesseract OCR (CER/WER) and Resume Skill Extraction (Precision/Recall/F1 + PII leakage). Add real annotated entries under 'samples'.",
+  "samples": []
+}

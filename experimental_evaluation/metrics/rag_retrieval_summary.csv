@@ -1,0 +1,17 @@
+metric,value
+Evaluated Queries (Total),28
+In-Domain Queries,21
+Out-of-Domain / Restricted Queries,7
+Deployed Hit Rate@1 / Recall@1,0.9524
+Deployed Hit Rate@2 / Recall@2,1.0
+Deployed Hit Rate@3 / Recall@3,1.0
+Deployed Hit Rate@4 / Recall@4,1.0
+Deployed Hit Rate@5 / Recall@5,1.0
+Deployed MRR,0.9762
+Unfiltered Hit Rate@1,0.9524
+Unfiltered MRR,0.9762
+Mean In-Domain Top-1 Similarity,0.6327
+OOD False Retrieval Rate (Unfiltered),1.0
+OOD False Retrieval Rate (Deployed),0.0
+RBAC / Quarantine Leaks,0
+PostgreSQL RLS Multi-Student Isolated,True

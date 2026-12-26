@@ -1,0 +1,7 @@
+component,category,implementation_status,training_status,evaluation_status
+Random Forest Classifier,Classification,IMPLEMENTED,NOT TRAINED,NOT EVALUATED
+XGBoost Classifier,Classification,IMPLEMENTED (dependency missing: xgboost not installed),NOT TRAINED,NOT EVALUATED
+Linear Regression,Regression,IMPLEMENTED,NOT TRAINED,NOT EVALUATED
+Voting Regressor,Regression,IMPLEMENTED,NOT TRAINED,NOT EVALUATED
+SHAP,XAI,IMPLEMENTED (dependency missing: shap not installed),N/A,NOT EVALUATED
+LIME,XAI,IMPLEMENTED (dependency missing: lime not installed),N/A,NOT EVALUATED

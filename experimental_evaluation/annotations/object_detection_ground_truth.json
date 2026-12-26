@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "description": "Ground-truth bounding-box annotation file for CareerBridge YOLOv8n evaluation. Populate 'images' and 'annotations' with real manually labelled proctoring frames.",
+  "categories": [
+    {"id": 67, "name": "cell phone"},
+    {"id": 63, "name": "laptop"},
+    {"id": 73, "name": "book"},
+    {"id": 65, "name": "remote"}
+  ],
+  "images": [],
+  "annotations": []
+}
